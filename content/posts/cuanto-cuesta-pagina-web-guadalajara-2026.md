@@ -1,7 +1,7 @@
 ---
 title: "Cuánto Cuesta una Página Web en Guadalajara en 2026"
 date: 2026-05-08
-lastmod: 2026-10-10
+lastmod: 2026-12-11
 draft: false
 slug: "cuanto-cuesta-pagina-web-guadalajara-2026"
 aliases: ["/posts/cuanto-cuesta-una-pagina-web-en-guadalajara-en-2026/"]
@@ -28,6 +28,8 @@ Para no darte rangos al aire, revisamos los precios que publican en sus propios 
 | **VonoaWeb** | $5,200 MXN (hasta 3 secciones) | $7,400 MXN (hasta 6 secciones) | $10,500 MXN | Pago único, IVA no incluido |
 
 Lo que más mueve el precio es cuántas secciones lleva el sitio, si vende en línea y qué tanto queda incluido: algunas agencias suman el dominio y el hosting del primer año, y otras los cobran aparte. Antes de comparar, pregunta qué incluye cada cotización.
+
+**Actualización de diciembre de 2026:** ampliamos la revisión a 8 agencias de Guadalajara y Zapopan, con el nombre de cada una, si cobran el IVA aparte, en cuánto entregan y la liga a la página donde publican su precio. Está en nuestra [comparativa de precios de páginas web en Guadalajara](https://vonoaweb.com/precios-paginas-web-guadalajara.html).
 
 ## ¿Por qué tanta variación?
 
