@@ -9,7 +9,10 @@ const __dirname = path.dirname(__filename);
 
 // ── APIs ──────────────────────────────────────────────
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-const MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash'];
+// En orden de preferencia. gemini-2.0-flash y 1.5-flash ya no existen, y desde
+// el 1-dic-2026 Google manda gemini-2.5-flash a gemini-3.5-flash-lite: queda
+// solo como último respaldo.
+const MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-2.5-flash'];
 const UNSPLASH_KEY = process.env.UNSPLASH_ACCESS_KEY;
 const PEXELS_KEY = process.env.PEXELS_API_KEY;
 
@@ -119,6 +122,101 @@ const topics = [
   // season: meses (1-12) en los que el tema es elegible
   { topic: "Cómo preparar tu tienda en línea para El Buen Fin", tags: ["e-commerce", "Buen Fin", "ventas", "México"], imgQuery: "online shopping sale discount", season: [10, 11] },
   { topic: "Marketing digital para negocios en temporada navideña en Guadalajara", tags: ["marketing digital", "navidad", "Guadalajara", "ventas"], imgQuery: "christmas shopping marketing", season: [11, 12] },
+
+  // ── Calendario dic-2026 a jun-2027 (agregado el 11-dic-2026) ──────────
+  // date:  día en que toca publicarlo (lunes, miércoles o viernes). Antes de
+  //        esa fecha no sale; si una corrida falla, sale en la siguiente.
+  // until: solo en temas de temporada: después de esa fecha ya no se publica.
+  // notes: indicaciones extra para Gemini en ese tema (ligas propias, qué no prometer).
+  // Las fechas salen de Google Trends (México y Jalisco, último año) y de
+  // fuentes oficiales: calendario SEP, SAT, AMVO (Hot Sale) y organizadores.
+  // -- Diciembre 2026 --
+  { date: "2026-12-11", until: "2026-12-31", topic: "Rosca de Reyes: cómo recibir pedidos por WhatsApp sin perder ninguno", tags: ["WhatsApp", "panaderías", "automatización", "Guadalajara"], imgQuery: "mexican sweet bread bakery" },
+  { date: "2026-12-14", until: "2026-12-31", topic: "Día de Reyes: cómo preparar tu tienda en línea para vender más", tags: ["e-commerce", "Día de Reyes", "ventas", "México"], imgQuery: "wrapped gifts toys celebration" },
+  { date: "2026-12-16", until: "2026-12-23", topic: "Vacaciones de diciembre: cómo no perder clientes por WhatsApp", tags: ["WhatsApp", "chatbot", "atención al cliente", "PYMES"], imgQuery: "christmas holidays smartphone message" },
+  { date: "2026-12-18", topic: "Cómo aparecer en las recomendaciones de Gemini, la IA de Google", tags: ["IA", "Gemini", "Google", "SEO"], imgQuery: "artificial intelligence assistant phone" },
+  { date: "2026-12-21", topic: "De Excel a un sistema a la medida: cuándo dar el salto", tags: ["software a la medida", "productividad", "PYMES", "Guadalajara"], imgQuery: "spreadsheet laptop office desk" },
+  { date: "2026-12-23", topic: "Cómo evitar que el chatbot con IA de tu negocio invente respuestas", tags: ["chatbot", "IA", "WhatsApp", "atención al cliente"], imgQuery: "customer chat smartphone conversation" },
+  { date: "2026-12-25", topic: "Tablero de ventas: ve los números de tu negocio en una sola pantalla", tags: ["software a la medida", "ventas", "analítica", "PYMES"], imgQuery: "business dashboard charts screen" },
+  { date: "2026-12-28", topic: "Search Console: cómo saber qué buscan tus clientes en Google", tags: ["SEO", "Google", "analítica", "PYMES"], imgQuery: "analytics dashboard laptop search" },
+  { date: "2026-12-30", topic: "Qué es el SEO para IA y en qué se diferencia del SEO de Google", tags: ["IA", "SEO", "ChatGPT", "PYMES"], imgQuery: "ai chatbot search laptop" },
+  // -- Enero 2027 --
+  { date: "2027-01-01", topic: "Qué preparar antes de pedir la página web de tu negocio", tags: ["diseño web", "PYMES", "guía", "Guadalajara"], imgQuery: "business owner planning notebook laptop" },
+  { date: "2027-01-04", until: "2027-01-22", topic: "Cómo conseguir clientes en enero sin gastar más en publicidad", tags: ["marketing digital", "ventas", "PYMES", "Guadalajara"], imgQuery: "small business owner shop counter" },
+  { date: "2027-01-06", topic: "Recordatorios de pago por WhatsApp: cómo cobrar sin incomodar", tags: ["automatización", "WhatsApp", "cobranza", "PYMES"], imgQuery: "smartphone payment reminder message" },
+  { date: "2027-01-08", topic: "¿De quién es tu página web? Dominio, hosting y código a tu nombre", tags: ["diseño web", "dominio", "hosting", "PYMES"], imgQuery: "business contract signing laptop" },
+  { date: "2027-01-11", topic: "Software para administrar condominios: cuotas, avisos y pagos", tags: ["software a la medida", "condominios", "cobranza", "Guadalajara"], imgQuery: "residential condominium buildings",
+    notes: "Enlaza a [Cuota Clara](https://vonoaweb.com/software-para-administrar-condominios.html), el software de VonoaWeb para administrar condominios. Si lo mencionas, no digas que timbra facturas (CFDI): entrega recibos con folio. Tampoco digas que los vecinos consultan su saldo en línea: en la versión en línea solo apartan áreas comunes, como la cancha o la casa club. No des su precio." },
+  { date: "2027-01-13", until: "2027-01-29", topic: "Intermoda: cómo convertir los contactos de la expo en pedidos", tags: ["ventas", "moda", "WhatsApp", "Guadalajara"], imgQuery: "trade show fashion booth" },
+  { date: "2027-01-15", topic: "Tienda en línea propia o Mercado Libre: qué le conviene a tu negocio", tags: ["e-commerce", "Mercado Libre", "comparativa", "PYMES"], imgQuery: "online seller packing orders boxes" },
+  { date: "2027-01-18", until: "2027-02-10", topic: "Página web para florerías en Guadalajara: pedidos para San Valentín", tags: ["diseño web", "florerías", "San Valentín", "Guadalajara"], imgQuery: "flower shop bouquets roses" },
+  { date: "2027-01-20", topic: "WordPress, Wix o página a la medida: qué le conviene a tu negocio", tags: ["diseño web", "WordPress", "comparativa", "PYMES"], imgQuery: "website builder laptop design" },
+  { date: "2027-01-22", topic: "Tienda en línea para mayoristas: precios por volumen y pedido mínimo", tags: ["e-commerce", "mayoreo", "B2B", "Guadalajara"], imgQuery: "wholesale warehouse boxes inventory" },
+  { date: "2027-01-25", until: "2027-02-10", topic: "San Valentín: cómo vender más con tu tienda en línea y WhatsApp", tags: ["e-commerce", "San Valentín", "ventas", "WhatsApp"], imgQuery: "valentines gifts roses chocolates" },
+  { date: "2027-01-27", topic: "Bing y Apple Maps: registra tu negocio también ahí, no solo en Google", tags: ["SEO", "búsqueda local", "Bing", "Apple Maps"], imgQuery: "smartphone map navigation city" },
+  { date: "2027-01-29", topic: "Por qué publicar tus precios en tu página web te trae mejores clientes", tags: ["diseño web", "precios", "ventas", "PYMES"], imgQuery: "price tag shop owner" },
+  // -- Febrero 2027 --
+  { date: "2027-02-01", until: "2027-03-10", topic: "Cuaresma: cómo recibir pedidos de mariscos por WhatsApp y en línea", tags: ["WhatsApp", "restaurantes", "Cuaresma", "Guadalajara"], imgQuery: "seafood shrimp mexican dish" },
+  { date: "2027-02-03", topic: "Qué preguntas debe contestar el chatbot de WhatsApp de tu negocio", tags: ["chatbot", "WhatsApp", "atención al cliente", "PYMES"], imgQuery: "whatsapp business chat smartphone" },
+  { date: "2027-02-05", topic: "Cómo aparecer en las respuestas de Meta AI en WhatsApp e Instagram", tags: ["IA", "Meta AI", "WhatsApp", "Instagram"], imgQuery: "smartphone social media messaging" },
+  { date: "2027-02-08", topic: "¿Tu negocio necesita una app o le basta con una página web?", tags: ["diseño web", "software a la medida", "comparativa", "PYMES"], imgQuery: "smartphone app laptop website" },
+  { date: "2027-02-10", topic: "Página web para mueblerías y fabricantes de muebles en Guadalajara", tags: ["diseño web", "muebles", "Guadalajara", "e-commerce"], imgQuery: "furniture showroom modern sofa" },
+  { date: "2027-02-12", topic: "Tienda en línea para artesanos de Tlaquepaque y Tonalá", tags: ["e-commerce", "artesanías", "Jalisco", "PYMES"], imgQuery: "mexican handcraft pottery artisan" },
+  { date: "2027-02-15", until: "2027-03-12", topic: "Reservas directas para Semana Santa: página web para hoteles y cabañas", tags: ["diseño web", "turismo", "Semana Santa", "Jalisco"], imgQuery: "mountain cabin vacation rental" },
+  { date: "2027-02-17", topic: "Sistema de pedidos y rutas para distribuidoras en Guadalajara", tags: ["software a la medida", "logística", "B2B", "Guadalajara"], imgQuery: "delivery van distribution warehouse" },
+  { date: "2027-02-19", topic: "Página web para agentes de seguros en Guadalajara", tags: ["diseño web", "seguros", "Guadalajara", "servicios profesionales"], imgQuery: "insurance agent meeting client office" },
+  { date: "2027-02-22", until: "2027-04-15", topic: "Chatbot de WhatsApp para contadores en temporada de declaración anual", tags: ["chatbot", "contadores", "WhatsApp", "declaración anual"], imgQuery: "accountant desk documents calculator" },
+  { date: "2027-02-24", topic: "Varias sucursales en Guadalajara: cómo aparecer en Google con cada una", tags: ["SEO", "búsqueda local", "Google Maps", "Guadalajara"], imgQuery: "city street storefronts shops" },
+  { date: "2027-02-26", topic: "Carritos abandonados: cómo recuperar ventas en tu tienda en línea", tags: ["e-commerce", "automatización", "ventas", "WhatsApp"], imgQuery: "online shopping cart laptop checkout" },
+  // -- Marzo 2027 --
+  { date: "2027-03-01", topic: "Qué poner en la página de Nosotros para que confíen en tu negocio", tags: ["diseño web", "conversiones", "reputación online", "PYMES"], imgQuery: "small business team portrait" },
+  { date: "2027-03-03", topic: "Cómo influyen las reseñas de Google en lo que recomienda ChatGPT", tags: ["IA", "ChatGPT", "reseñas", "reputación online"], imgQuery: "five star review smartphone" },
+  { date: "2027-03-05", topic: "Página web para técnicos y servicios a domicilio en Guadalajara", tags: ["diseño web", "servicios a domicilio", "Guadalajara", "SEO"], imgQuery: "technician repair home service" },
+  { date: "2027-03-08", topic: "Chatbot de WhatsApp para inmobiliarias: cómo filtrar prospectos", tags: ["chatbot", "WhatsApp", "inmobiliarias", "Guadalajara"], imgQuery: "real estate agent phone house keys" },
+  { date: "2027-03-10", topic: "Cotizador en tu página web: que el cliente calcule su precio solo", tags: ["diseño web", "precios", "automatización", "conversiones"], imgQuery: "calculator quote laptop customer" },
+  { date: "2027-03-12", topic: "TikTok para negocios locales en Guadalajara: cómo empezar", tags: ["marketing digital", "TikTok", "redes sociales", "Guadalajara"], imgQuery: "filming smartphone small business video" },
+  { date: "2027-03-15", topic: "Fotos de producto para tu tienda en línea: cómo tomarlas con tu celular", tags: ["e-commerce", "fotografía", "ventas", "PYMES"], imgQuery: "product photography smartphone table" },
+  { date: "2027-03-17", topic: "Negocio sin local: cómo aparecer en Google con área de servicio", tags: ["SEO", "búsqueda local", "Google Maps", "PYMES"], imgQuery: "service van city map" },
+  { date: "2027-03-19", topic: "Sistema para controlar la producción en talleres y fábricas pequeñas", tags: ["software a la medida", "industria", "PYMES", "Jalisco"], imgQuery: "small factory workshop production" },
+  { date: "2027-03-22", topic: "Botón de WhatsApp en tu página: dónde ponerlo para que te escriban", tags: ["diseño web", "WhatsApp", "conversiones", "PYMES"], imgQuery: "website chat button phone" },
+  { date: "2027-03-24", topic: "Página web para instaladores de minisplits en Guadalajara", tags: ["diseño web", "aire acondicionado", "servicios a domicilio", "Guadalajara"], imgQuery: "air conditioner installation technician" },
+  { date: "2027-03-26", topic: "Resúmenes con IA de Google (AI Overviews): cómo aparecer con tu negocio", tags: ["IA", "SEO", "Google", "PYMES"], imgQuery: "google search smartphone screen" },
+  { date: "2027-03-29", topic: "Página web para fabricantes y tiendas de calzado en Guadalajara", tags: ["diseño web", "calzado", "e-commerce", "Guadalajara"], imgQuery: "shoe store display leather shoes" },
+  { date: "2027-03-31", topic: "Chatbot en tu página web o en WhatsApp: dónde conviene ponerlo", tags: ["chatbot", "IA", "WhatsApp", "diseño web"], imgQuery: "chatbot website laptop phone" },
+  // -- Abril 2027 --
+  { date: "2027-04-02", topic: "Google Merchant Center: cómo mostrar tus productos gratis en Google", tags: ["e-commerce", "Google", "SEO", "ventas"], imgQuery: "online store products laptop" },
+  { date: "2027-04-05", topic: "Categorías de tu perfil de Google: cómo elegirlas bien", tags: ["SEO", "búsqueda local", "Google Maps", "PYMES"], imgQuery: "google maps business listing phone" },
+  { date: "2027-04-07", topic: "Página web para salones de fiestas infantiles en Guadalajara", tags: ["diseño web", "eventos", "Día del Niño", "Guadalajara"], imgQuery: "kids birthday party balloons" },
+  { date: "2027-04-09", topic: "Sistema para administrar rentas de casas y locales comerciales", tags: ["software a la medida", "inmobiliarias", "cobranza", "Guadalajara"], imgQuery: "house keys rental property" },
+  { date: "2027-04-12", topic: "Página web para impermeabilizadoras en Guadalajara", tags: ["diseño web", "construcción", "servicios a domicilio", "Guadalajara"], imgQuery: "roof waterproofing worker" },
+  { date: "2027-04-14", topic: "Página web para joyerías y fabricantes de joyería en Guadalajara", tags: ["diseño web", "joyería", "Guadalajara", "e-commerce"], imgQuery: "jewelry store display gold rings" },
+  { date: "2027-04-16", topic: "Página web en inglés para vender a Estados Unidos desde Jalisco", tags: ["diseño web", "exportación", "B2B", "Jalisco"], imgQuery: "export shipping containers business" },
+  { date: "2027-04-19", until: "2027-05-07", topic: "Tarjetas de regalo en línea para el Día de las Madres", tags: ["e-commerce", "Día de las Madres", "ventas", "México"], imgQuery: "gift card flowers mother" },
+  { date: "2027-04-21", topic: "Página web para mudanzas y fletes en Guadalajara", tags: ["diseño web", "mudanzas", "logística", "Guadalajara"], imgQuery: "moving truck boxes movers" },
+  { date: "2027-04-23", until: "2027-05-07", topic: "Reservaciones para el Día de las Madres: cómo tomarlas por WhatsApp", tags: ["WhatsApp", "restaurantes", "Día de las Madres", "automatización"], imgQuery: "restaurant family celebration table" },
+  { date: "2027-04-26", topic: "Datos estructurados: cómo hacer que Google y la IA entiendan tu negocio", tags: ["SEO", "IA", "Google", "SEO técnico"], imgQuery: "code laptop website structure" },
+  { date: "2027-04-28", until: "2027-05-21", topic: "Hot Sale: cómo preparar tu tienda en línea si eres un negocio pequeño", tags: ["e-commerce", "Hot Sale", "ventas", "México"], imgQuery: "online sale shopping laptop" },
+  { date: "2027-04-30", topic: "Chatbot con IA: cuándo pasarle la conversación a una persona", tags: ["chatbot", "IA", "atención al cliente", "WhatsApp"], imgQuery: "customer service agent headset" },
+  // -- Mayo 2027 --
+  { date: "2027-05-03", topic: "Cómo vender productos sobre pedido en tu tienda en línea", tags: ["e-commerce", "ventas", "inventario", "PYMES"], imgQuery: "artisan workshop handmade product" },
+  { date: "2027-05-05", topic: "Cómo responder una reseña negativa en Google sin perder clientes", tags: ["reseñas", "Google Maps", "reputación online", "PYMES"], imgQuery: "customer feedback phone review" },
+  { date: "2027-05-07", topic: "Página web para empresas de limpieza en Guadalajara", tags: ["diseño web", "limpieza", "servicios a domicilio", "Guadalajara"], imgQuery: "cleaning service team office" },
+  { date: "2027-05-10", topic: "Órdenes de servicio digitales para talleres y técnicos", tags: ["software a la medida", "automotriz", "servicios a domicilio", "PYMES"], imgQuery: "mechanic tablet workshop" },
+  { date: "2027-05-12", topic: "Página web hackeada: cómo darte cuenta y qué hacer", tags: ["diseño web", "seguridad web", "mantenimiento", "PYMES"], imgQuery: "cyber security laptop warning" },
+  { date: "2027-05-14", topic: "Tienda en línea para refaccionarias: catálogo por modelo de auto", tags: ["e-commerce", "refaccionarias", "automotriz", "Guadalajara"], imgQuery: "auto parts store shelves" },
+  { date: "2027-05-17", topic: "Por qué ChatGPT da datos equivocados de tu negocio y cómo corregirlo", tags: ["IA", "ChatGPT", "reputación online", "PYMES"], imgQuery: "laptop ai chat screen" },
+  { date: "2027-05-19", topic: "Página web para fotógrafos: cómo llenar tu agenda de graduaciones", tags: ["diseño web", "fotografía", "citas", "Guadalajara"], imgQuery: "graduation photographer camera" },
+  { date: "2027-05-21", topic: "Pedidos de WhatsApp directo a una hoja de cálculo: cómo automatizarlo", tags: ["automatización", "WhatsApp", "productividad", "PYMES"], imgQuery: "spreadsheet orders laptop phone" },
+  { date: "2027-05-24", topic: "Página web para estéticas caninas y tiendas de mascotas en Guadalajara", tags: ["diseño web", "mascotas", "citas", "Guadalajara"], imgQuery: "dog grooming salon" },
+  { date: "2027-05-26", topic: "Vender en Instagram y en tu tienda en línea con un solo inventario", tags: ["e-commerce", "Instagram", "inventario", "PYMES"], imgQuery: "instagram shop smartphone products" },
+  { date: "2027-05-28", topic: "Códigos QR rastreables: cómo saber si tus volantes y anuncios funcionan", tags: ["marketing digital", "códigos QR", "analítica", "PYMES"], imgQuery: "qr code flyer scan phone" },
+  { date: "2027-05-31", topic: "Chatbot de WhatsApp para talleres mecánicos: citas y cotizaciones", tags: ["chatbot", "WhatsApp", "automotriz", "Guadalajara"], imgQuery: "car mechanic garage" },
+  // -- Junio 2027 --
+  { date: "2027-06-02", topic: "Página web para barberías en Guadalajara: citas en línea", tags: ["diseño web", "barberías", "citas", "Guadalajara"], imgQuery: "barber shop haircut" },
+  { date: "2027-06-04", until: "2027-06-17", topic: "Día del Padre: cómo vender regalos personalizados por WhatsApp", tags: ["WhatsApp", "Día del Padre", "ventas", "e-commerce"], imgQuery: "personalized gift father" },
+  { date: "2027-06-07", topic: "Página web para coaches y consultores: cómo conseguir clientes en línea", tags: ["diseño web", "servicios profesionales", "marketing digital", "PYMES"], imgQuery: "business coach meeting laptop" },
+  { date: "2027-06-09", topic: "Cómo vender cursos en línea desde tu propia página web", tags: ["e-commerce", "cursos en línea", "diseño web", "PYMES"], imgQuery: "online course laptop learning" },
+  { date: "2027-06-11", topic: "Página web para ferreterías y casas de materiales en Guadalajara", tags: ["diseño web", "ferreterías", "construcción", "Guadalajara"], imgQuery: "hardware store tools shelves" },
 ];
 
 const brandImages = [
@@ -175,19 +273,35 @@ function isInSeason(topic, month) {
   return topic.season.includes(month);
 }
 
-function pickTopic() {
-  const used = getUsedSlugs();
-  const month = new Date().getMonth() + 1; // 1-12
+const today = () => new Date().toISOString().split('T')[0];
 
-  // Preferencia: no usados Y en temporada
-  let pool = topics.filter(t => !used.includes(slugify(t.topic)) && isInSeason(t, month));
+// Temas que todavía pueden salir: sin usar y sin vencer ("until").
+function pendingTopics(date = today(), used = getUsedSlugs()) {
+  return topics.filter(t => !used.includes(slugify(t.topic)) && (!t.until || date <= t.until));
+}
+
+// Elige el tema del día. Un tema con "date" nunca sale antes de esa fecha.
+function pickTopic(date = today(), used = getUsedSlugs()) {
+  const month = Number(date.slice(5, 7)); // 1-12
+  const due = pendingTopics(date, used)
+    .filter(t => isInSeason(t, month) && (!t.date || t.date <= date));
 
   // Sin temas nuevos no se publica nada: repetir un tema crea un segundo
   // articulo que compite con el primero en Google (canibalizacion).
-  if (!pool.length) return null;
+  if (!due.length) return null;
 
-  // Aleatorio entre disponibles para variar categorías
-  return pool[Math.floor(Math.random() * pool.length)];
+  // Los de temporada van primero, el que vence antes: su ventana es corta y,
+  // si una corrida falló, no deben perderse detrás de los demás.
+  const seasonal = due.filter(t => t.until || t.season)
+    .sort((a, b) => (a.until || '9999').localeCompare(b.until || '9999') || (a.date || '').localeCompare(b.date || ''));
+  if (seasonal.length) return seasonal[0];
+
+  // Luego el calendario, en orden de fecha.
+  const planned = due.filter(t => t.date).sort((a, b) => a.date.localeCompare(b.date));
+  if (planned.length) return planned[0];
+
+  // Temas sin fecha: aleatorio para variar categorías
+  return due[Math.floor(Math.random() * due.length)];
 }
 
 // ── Image APIs (Pexels → Unsplash → Brand fallback) ─
@@ -258,12 +372,13 @@ async function geminiGenerate(prompt, maxTokens = 2500) {
       try {
         const result = await model.generateContent({
           contents: [{ role: 'user', parts: [{ text: prompt }] }],
+          // Sin "temperature": Gemini 3 la ignora y Google avisa que los
+          // modelos siguientes la rechazarán con error 400.
           generationConfig: {
-            temperature: 0.75,
             maxOutputTokens: maxTokens,
           },
         });
-        // gemini-2.5 "piensa" antes de responder y esos tokens cuentan contra
+        // Gemini "piensa" antes de responder y esos tokens cuentan contra
         // maxOutputTokens: con un limite corto la respuesta sale vacia o cortada.
         // Una respuesta cortada no se publica; se intenta con el siguiente modelo.
         const finish = result.response.candidates?.[0]?.finishReason;
@@ -271,6 +386,7 @@ async function geminiGenerate(prompt, maxTokens = 2500) {
           console.log(`⚠️  ${modelName} se quedó sin tokens (respuesta cortada).`);
           break;
         }
+        console.log(`🤖 Respondió ${modelName}`);
         return result.response.text().trim();
       } catch (err) {
         const isRetryable = err.message?.includes('503') || err.message?.includes('429') || err.message?.includes('overloaded') || err.message?.includes('high demand');
@@ -289,11 +405,14 @@ async function geminiGenerate(prompt, maxTokens = 2500) {
   throw new Error('Todos los modelos de Gemini fallaron después de múltiples reintentos');
 }
 
-async function generateArticle(topic) {
-  const prompt = `Eres un experto en diseño web, IA y marketing digital para PYMES en Guadalajara, Jalisco. Trabajas en VonoaWeb, una agencia real de diseño web en Zapopan.
+function articlePrompt(topic, date = today(), notes = '') {
+  const fecha = new Date(`${date}T12:00:00Z`).toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return `Eres un experto en diseño web, IA y marketing digital para PYMES en Guadalajara, Jalisco. Trabajas en VonoaWeb, una agencia real de diseño web en Zapopan.
 
 Escribe un artículo de blog de 900-1200 palabras sobre: "${topic}"
 
+Se publica el ${fecha}. Tenlo en cuenta para no hablar de fechas pasadas como si fueran futuras; si el tema es de temporada, el consejo debe servir para la que viene. No hace falta mencionar la fecha.
+${notes ? `\nIndicaciones para este tema: ${notes}\n` : ''}
 REGLAS ESTRICTAS:
 - Tono profesional pero cercano, como hablando con el dueño de un negocio local en Guadalajara
 - Incluye datos y ejemplos específicos de Guadalajara/Zapopan/Jalisco cuando sea relevante
@@ -303,16 +422,19 @@ REGLAS ESTRICTAS:
 - Incluye al menos una tabla comparativa si aplica al tema
 - NO uses frases genéricas como "en el mundo digital actual", "en la era de la tecnología", "en el competitivo mundo de"
 - NO empieces párrafos con "Es importante", "Cabe destacar", "Sin duda alguna"
-- Si mencionas precios de VonoaWeb, usa SOLO estos (MXN, IVA no incluido; vigentes en https://vonoaweb.com/precios.html): páginas web en pago único desde $5,200 (Impulso), $7,400 (Presencia Pro) y $10,500 (tienda en línea); Asistente IA $4,999 de instalación + $2,999 al mes; automatización de procesos $2,999 de instalación + $1,999 al mes por automatización; marketing digital + SEO $4,500 al mes (el presupuesto de anuncios se paga aparte); software a la medida: cotización personalizada, se paga una sola vez y el código es del cliente, sin rentas mensuales ni licencias por usuario (no des un precio)
+- Si mencionas precios de VonoaWeb, usa SOLO estos (MXN, IVA no incluido; vigentes en https://vonoaweb.com/precios.html): páginas web en pago único desde $5,200 (Impulso), $7,400 (Presencia Pro) y $10,500 (tienda en línea); Asistente IA $4,999 de instalación + $2,999 al mes; automatización de procesos $2,999 de instalación + $1,999 al mes por automatización; marketing digital + SEO $4,500 al mes (el presupuesto de anuncios se paga aparte); SEO para IA (que ChatGPT, Gemini y Meta AI recomienden el negocio) desde $2,999 al mes por sitio (vigente en https://vonoaweb.com/seo-para-ia.html); software a la medida: cotización personalizada, se paga una sola vez y el código es del cliente, sin rentas mensuales ni licencias por usuario (no des un precio)
 - NO inventes casos de clientes, nombres de negocios, testimonios ni porcentajes de resultados. Si das una estadística, que sea conocida y atribuida a su fuente (Google, INEGI, AMVO); si no la conoces con certeza, no la pongas
-- Enlaza en el texto, con Markdown, a la página de VonoaWeb que corresponda: [servicios](https://vonoaweb.com/servicios.html), [precios](https://vonoaweb.com/precios.html), [portafolio](https://vonoaweb.com/portafolio.html), [chatbot con IA para WhatsApp](https://vonoaweb.com/chatbot-whatsapp-ia.html), [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) , [software a la medida](https://vonoaweb.com/software-a-la-medida.html), [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html), [automatización de procesos](https://vonoaweb.com/automatizacion-de-procesos.html) o, si el artículo es de ese giro, páginas web para [dentistas](https://vonoaweb.com/paginas-web-para-dentistas.html), [médicos y consultorios](https://vonoaweb.com/paginas-web-para-medicos.html), [restaurantes](https://vonoaweb.com/paginas-web-para-restaurantes.html) o [abogados](https://vonoaweb.com/paginas-web-para-abogados.html)
+- NO inventes fechas de eventos ni plazos (Hot Sale, Buen Fin, expos, trámites del SAT): da solo fechas fijas y conocidas, como el 14 de febrero o el 10 de mayo, y para las demás remite a la fuente oficial (AMVO, SAT o el organizador)
+- Enlaza en el texto, con Markdown, a la página de VonoaWeb que corresponda: [servicios](https://vonoaweb.com/servicios.html), [precios](https://vonoaweb.com/precios.html), [portafolio](https://vonoaweb.com/portafolio.html), [chatbot con IA para WhatsApp](https://vonoaweb.com/chatbot-whatsapp-ia.html), [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) , [software a la medida](https://vonoaweb.com/software-a-la-medida.html), [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html), [SEO para IA](https://vonoaweb.com/seo-para-ia.html), [automatización de procesos](https://vonoaweb.com/automatizacion-de-procesos.html) o, si el artículo es de ese giro, páginas web para [dentistas](https://vonoaweb.com/paginas-web-para-dentistas.html), [médicos y consultorios](https://vonoaweb.com/paginas-web-para-medicos.html), [restaurantes](https://vonoaweb.com/paginas-web-para-restaurantes.html) o [abogados](https://vonoaweb.com/paginas-web-para-abogados.html)
 - Termina con una conclusión que invite a pedir una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de su página o a contactar a VonoaWeb en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html)
 - NO incluyas el título principal (H1), empieza directo con el contenido
 - Escribe en español de México natural (usa "tú", no "usted")
 - NO incluyas "Artículo escrito con IA" ni disclaimers
 - Que cada sección aporte valor real, no relleno`;
+}
 
-  return geminiGenerate(prompt, 12000);
+async function generateArticle(topic, date, notes) {
+  return geminiGenerate(articlePrompt(topic, date, notes), 12000);
 }
 
 async function generateAltText(title) {
@@ -326,7 +448,7 @@ REGLAS:
 - Devuelve SOLO el texto, sin explicaciones ni prefijos
 Ejemplo: "Consultorio médico moderno con diseño web profesional en Guadalajara"`;
 
-  const result = (await geminiGenerate(prompt, 2048)).replace(/"/g, '');
+  const result = (await geminiGenerate(prompt, 8192)).replace(/"/g, '');
   // Fallback si la respuesta es muy corta
   if (result.length < 30) return `${title} - VonoaWeb Guadalajara`;
   return result;
@@ -344,7 +466,7 @@ REGLAS:
 - Devuelve SOLO el texto de la meta description, nada más
 Ejemplo: "Descubre cómo el SEO local puede ayudar a tu negocio en Guadalajara a aparecer en Google. Guía completa con estrategias probadas."`;
 
-  const result = (await geminiGenerate(prompt, 2048)).replace(/"/g, '');
+  const result = (await geminiGenerate(prompt, 8192)).replace(/"/g, '');
   // Fallback si la respuesta es muy corta
   if (result.length >= 50) return result.length > 160 ? result.slice(0, 157).replace(/\s+\S*$/, '') + '...' : result;
   // Respaldo: el primer parrafo del articulo, recortado a 155 caracteres
@@ -356,7 +478,7 @@ Ejemplo: "Descubre cómo el SEO local puede ayudar a tu negocio en Guadalajara a
 // ── Main ─────────────────────────────────────────────
 
 async function main() {
-  const date = new Date().toISOString().split('T')[0];
+  const date = today();
 
   // Idempotencia: si ya se publicó hoy, no hacer nada (varios triggers de respaldo)
   if (alreadyPublishedOn(date)) {
@@ -364,12 +486,17 @@ async function main() {
     return;
   }
 
-  const picked = pickTopic();
+  const picked = pickTopic(date);
   if (!picked) {
-    console.log('✋ No quedan temas nuevos en temporada. Agrega temas a la lista `topics`.');
-    return;
+    const next = pendingTopics(date).map(t => t.date).filter(d => d && d > date).sort()[0];
+    if (next) {
+      console.log(`✋ Hoy no toca tema. El siguiente está programado para el ${next}.`);
+      return;
+    }
+    // En rojo, no en verde: así GitHub avisa en vez de pasar en silencio.
+    throw new Error('No quedan temas por publicar. Agrega temas con fecha a la lista `topics` en scripts/generate-post.js.');
   }
-  const { topic, tags, imgQuery } = picked;
+  const { topic, tags, imgQuery, notes } = picked;
   const slug = slugify(topic);
 
   console.log(`\n🚀 Generando artículo: "${topic}"`);
@@ -378,7 +505,7 @@ async function main() {
 
   // Generar contenido e imagen en paralelo
   const [content, altText, img] = await Promise.all([
-    generateArticle(topic),
+    generateArticle(topic, date, notes),
     generateAltText(topic),
     getImage(imgQuery),
   ]);
@@ -427,10 +554,18 @@ ${content}
   console.log(`🔍 Crédito: ${img.credit}`);
   console.log(`📋 Descripción SEO: ${description}`);
   console.log(`📊 Palabras: ~${content.split(/\s+/).length}`);
+
+  // Aviso con tres semanas de anticipación (amarillo en el resumen de la
+  // corrida en GitHub Actions) para agregar temas antes de que se acaben.
+  const left = pendingTopics(date);
+  if (left.length <= 9) {
+    const last = left.map(t => t.date).filter(Boolean).sort().pop();
+    console.log(`::warning::Quedan ${left.length} temas por publicar${last ? ` (el último programado para el ${last})` : ''}. Agrega más en scripts/generate-post.js.`);
+  }
 }
 
 // Exports para pruebas (no se ejecuta main al importar)
-export { topics, slugify, isInSeason, pickTopic, alreadyPublishedOn };
+export { topics, slugify, isInSeason, pickTopic, pendingTopics, alreadyPublishedOn, articlePrompt };
 
 // Solo ejecuta main() cuando se corre el script directamente (node generate-post.js)
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
