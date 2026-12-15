@@ -111,4 +111,4 @@ Saber si tu página web te está trayendo clientes no tiene por qué ser un mist
 
 Desde VonoaWeb, estamos listos para ayudarte a implementar GA4 correctamente y a interpretar esos datos para que tu negocio en Guadalajara o Jalisco crezca. Deja de adivinar y empieza a tomar decisiones basadas en información real.
 
-¿Quieres ver cómo tu negocio puede brillar en línea y atraer más clientes? Te invitamos a solicitar una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web. O si lo prefieres, contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html) para platicar sobre tus necesidades.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

@@ -115,4 +115,4 @@ Sabemos que tu agencia de viajes es más que un negocio; es el sueño de muchas 
 
 No dejes que tu agencia de viajes se quede atrás. Una página web profesional, optimizada y con herramientas de IA, es el pasaporte de tu negocio hacia el éxito. Es la mejor manera de conectar con tus clientes en Guadalajara y más allá, ofreciéndoles la confianza y la comodidad que merecen.
 
-En VonoaWeb, estamos listos para ayudarte a construir esa plataforma digital que tu agencia necesita. Te invitamos a pedir una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu futura página web o a contactarnos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html). ¡Hagamos que tu agencia de viajes despegue en el mundo digital!
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

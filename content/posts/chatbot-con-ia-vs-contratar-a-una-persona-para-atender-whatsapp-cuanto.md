@@ -129,4 +129,4 @@ Si buscas soluciones tecnológicas a la medida para tu negocio, recuerda que en 
 
 En VonoaWeb, estamos comprometidos con el crecimiento de las PYMES de Guadalajara y Zapopan. Queremos ayudarte a que tu negocio sea más eficiente y rentable.
 
-Si te interesa ver cómo un chatbot con IA puede transformar la atención al cliente de tu negocio, te invitamos a pedir una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web con nosotros, o simplemente a contactarnos para platicar sobre tus necesidades en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html). Será un gusto asesorarte.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

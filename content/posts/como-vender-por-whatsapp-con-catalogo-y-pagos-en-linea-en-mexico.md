@@ -117,4 +117,4 @@ Puedes revisar todos nuestros [precios](https://vonoaweb.com/precios.html) y [se
 
 Vender por WhatsApp con catálogo y pagos en línea no es una moda, es una necesidad para cualquier negocio que quiera conectar con sus clientes en Guadalajara de forma eficiente. Te permite ofrecer una experiencia de compra rápida, cercana y segura.
 
-En VonoaWeb, estamos listos para ayudarte a implementar estas estrategias y llevar tu negocio al siguiente nivel. ¿Quieres ver cómo luciría tu propia [página web](https://vonoaweb.com/servicios.html) o [tienda en línea](https://vonoaweb.com/tienda-en-linea.html)? Pide una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) o contáctanos hoy mismo en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

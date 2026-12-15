@@ -126,4 +126,4 @@ En VonoaWeb, creemos que una inversión en tu presencia digital es una inversió
 
 Si quieres llevar tu negocio de logística al siguiente nivel, con un sitio web que realmente trabaje para ti, integrando la inteligencia artificial y una estrategia de marketing digital efectiva, estamos listos para ayudarte. Ponte en contacto con nosotros para platicar de tus necesidades y ver cómo podemos construir la solución ideal para tu empresa.
 
-Te invitamos a solicitar una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de cómo se vería tu nueva página web o contactarnos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

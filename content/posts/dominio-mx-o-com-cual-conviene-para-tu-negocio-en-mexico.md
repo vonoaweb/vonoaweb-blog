@@ -120,4 +120,4 @@ Elegir entre .com y .mx no tiene por qué ser complicado. Piensa en tus metas a 
 
 No importa cuál sea tu elección, el siguiente paso es construir una presencia digital que realmente represente a tu negocio. En VonoaWeb, estamos listos para ayudarte a dar ese paso.
 
-¿Quieres ver cómo luciría tu negocio en línea con un dominio que te represente? Solicita una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web. O si prefieres, [contáctanos](https://vonoaweb.com/contacto.html) en vonoaweb.com/contacto.html para platicar sobre tus ideas. Estamos aquí para impulsar tu negocio en el entorno digital.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

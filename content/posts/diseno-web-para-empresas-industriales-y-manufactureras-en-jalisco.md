@@ -130,6 +130,6 @@ El diseño web para el sector industrial y manufacturero en Jalisco no es solo u
 
 Entendemos las necesidades de las empresas jaliscienses y sabemos cómo crear soluciones web que realmente generen valor. No te quedes atrás en la carrera digital.
 
-¿Listo para llevar tu empresa industrial al siguiente nivel en línea? Te invitamos a solicitar una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu futura página web. Así podrás ver cómo tu visión cobra vida antes de comprometerte.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).
 
 O si lo prefieres, contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html). Será un placer platicar contigo sobre tus proyectos.

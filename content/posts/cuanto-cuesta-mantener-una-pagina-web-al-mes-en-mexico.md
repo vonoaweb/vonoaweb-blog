@@ -157,4 +157,4 @@ El costo de mantener una página web en México es variable, pero siempre es una
 
 Si estás listo para llevar tu negocio al siguiente nivel con una página web que realmente funcione para ti, o si simplemente tienes más preguntas sobre cómo optimizar tu inversión digital, estamos aquí para ayudarte.
 
-Te invitamos a pedir una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web, sin compromiso, para que veas el potencial que tiene tu negocio en línea. O bien, puedes contactarnos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html) para platicar sobre tus necesidades. ¡Estamos en Zapopan, listos para apoyar a los negocios de Jalisco!
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

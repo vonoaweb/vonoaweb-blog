@@ -163,4 +163,4 @@ Sabemos que quieres ver resultados, y por eso nuestro enfoque va más allá del 
 
 En resumen, que tu página web nueva aparezca en Google es un proceso que requiere paciencia, estrategia y trabajo constante. No es una carrera de velocidad, sino de resistencia. Pero con las herramientas adecuadas y un equipo experto como VonoaWeb, puedes asegurar que tu negocio de Guadalajara no solo aparezca, sino que brille en los resultados de búsqueda.
 
-¿Listo para que tu negocio en Guadalajara o Zapopan despegue en línea? Te invitamos a pedir una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu nueva página web o a contactarnos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html) para platicar sobre tus objetivos.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

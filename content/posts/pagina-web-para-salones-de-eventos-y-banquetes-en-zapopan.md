@@ -126,4 +126,4 @@ En VonoaWeb, entendemos que cada negocio es diferente. Por eso, ofrecemos difere
 
 Una página web no es un gasto, es la inversión más inteligente que puedes hacer para el futuro de tu salón de eventos o banquetería en Zapopan. Te abre las puertas a un sinfín de clientes que buscan exactamente lo que tú ofreces.
 
-¿Listo para llevar tu negocio al siguiente nivel y asegurar que tu salón de eventos o banquetería sea el elegido en Jalisco? En VonoaWeb, estamos aquí para ayudarte. Te invitamos a pedir una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu futura página web o a contactarnos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html). Será un placer platicar contigo y diseñar la estrategia digital que tu negocio necesita para brillar.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

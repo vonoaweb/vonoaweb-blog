@@ -119,4 +119,4 @@ Entendemos las particularidades de los negocios aquí en Jalisco. Nuestro objeti
 
 La decisión entre Shopify y WooCommerce es estratégica. No hay una plataforma "mejor" en términos absolutos, sino la que mejor se adapta a lo que tu negocio necesita hoy y en el futuro. Evalúa tus recursos, tus conocimientos técnicos y, sobre todo, tus objetivos comerciales.
 
-Si aún tienes dudas o quieres una opinión experta para tu caso particular, en VonoaWeb estamos para ayudarte. Contáctanos y podemos platicar sobre tus metas. Incluso, podemos prepararte una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web para que veas el potencial. Visita [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html) y comencemos a construir tu éxito en línea.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

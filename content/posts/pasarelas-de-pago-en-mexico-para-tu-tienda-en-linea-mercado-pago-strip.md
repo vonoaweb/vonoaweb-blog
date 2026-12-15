@@ -131,4 +131,4 @@ Puedes consultar nuestros [precios](https://vonoaweb.com/precios.html) y ver alg
 
 Elegir la pasarela de pago correcta es una de las decisiones más importantes para el éxito de tu tienda en línea. Tómate el tiempo para investigar, comparar y, si es necesario, pedir asesoramiento experto. Un buen sistema de pago no solo te facilitará la vida, sino que también impulsará la confianza y las ventas de tu negocio en Guadalajara y más allá.
 
-¿Listo para llevar tu negocio al siguiente nivel con una tienda en línea y una pasarela de pago eficiente? Permítenos ayudarte a visualizar tu proyecto. Solicita una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html). En VonoaWeb, estamos aquí para hacer crecer tu negocio.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

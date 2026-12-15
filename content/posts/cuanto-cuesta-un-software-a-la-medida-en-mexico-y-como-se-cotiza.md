@@ -122,4 +122,4 @@ Estos son solo algunos ejemplos de cómo el software a la medida puede resolver 
 
 En VonoaWeb, estamos listos para ayudarte a llevar tu negocio al siguiente nivel. Entendemos las particularidades del mercado de Guadalajara y cómo la tecnología puede ser tu mejor aliado.
 
-Si estás listo para transformar tus operaciones con una solución tecnológica hecha a tu medida, te invitamos a que nos contactes. Podemos platicar sobre tu proyecto y darte una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web, o simplemente resolver tus dudas en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

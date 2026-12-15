@@ -100,4 +100,4 @@ Para ayudarte a visualizar mejor las opciones, aquí te presento una tabla compa
 
 La Navidad en Guadalajara es una época de oportunidades. Con una estrategia digital enfocada y las herramientas adecuadas, tu negocio puede alcanzar un éxito sin precedentes. En VonoaWeb, estamos listos para ayudarte a planificar y ejecutar estas estrategias para que tu marca resuene en cada hogar tapatío.
 
-¿Listo para transformar tu temporada navideña? Permítenos mostrarte cómo podemos ayudarte. Solicita una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html). ¡Juntos haremos que esta Navidad sea la mejor para tu negocio!
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

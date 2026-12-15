@@ -122,4 +122,4 @@ Nos enorgullece ofrecerte soluciones robustas y escalables, con el soporte cerca
 
 Tu salón de belleza o estética en Guadalajara merece una presencia digital que refleje la calidad de tus servicios. En VonoaWeb, estamos listos para ayudarte a construir esa presencia. Desde un diseño web atractivo y funcional hasta la implementación de herramientas de inteligencia artificial y estrategias de marketing digital, tenemos la experiencia para llevar tu negocio al siguiente nivel.
 
-No dejes pasar más tiempo. Es hora de que tu negocio brille también en el mundo digital. ¡Contáctanos! Te invitamos a pedir una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web o a contactarnos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

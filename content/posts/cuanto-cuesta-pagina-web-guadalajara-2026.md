@@ -119,4 +119,4 @@ Eso es lo que debe hacer una buena página: recibir reservas a medianoche, llena
 
 La pregunta no es si necesitas un sitio web. Es cuánto te está costando no tener uno bueno.
 
-Revisa los [precios de VonoaWeb](https://vonoaweb.com/precios.html#cuanto-cuesta) o pide una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) para ver cómo se vería la página de tu negocio antes de pagar.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

@@ -118,4 +118,4 @@ Te invitamos a explorar nuestro [portafolio](https://vonoaweb.com/portafolio.htm
 
 Al final del día, no hay una respuesta única. La mejor elección para tu PYME en Guadalajara dependerá de una evaluación honesta de tus necesidades, tu presupuesto y tus planes de crecimiento.
 
-Si tienes dudas o quieres una asesoría más personalizada para tu negocio, en VonoaWeb estamos listos para ayudarte. Podemos diseñar una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web o conversar sobre tus requerimientos de software. Contáctanos hoy mismo en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html). Juntos encontraremos la solución digital que impulse tu éxito.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

@@ -103,4 +103,4 @@ Contamos con paquetes de páginas web en pago único desde $5,200 en plan Impuls
 
 Si tu operación requiere funciones personalizadas para cocina, rutas de reparto y control de inventario, diseñamos [software a la medida](https://vonoaweb.com/software-a-la-medida.html) con cotización personalizada: pagas una sola vez, el código te pertenece y te olvidas de rentas mensuales.
 
-No dejes que los mensajes sin responder te quiten ventas en esta temporada de Reyes. Pide hoy una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu sitio web o ponte en contacto con nosotros en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html) para automatizar tus pedidos.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

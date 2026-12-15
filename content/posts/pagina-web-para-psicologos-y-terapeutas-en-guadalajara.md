@@ -110,4 +110,4 @@ Cada artículo te ayuda a posicionarte como un referente en tu área de especial
 
 En VonoaWeb, estamos listos para ser tus aliados en este camino. Entendemos las particularidades del mercado en Guadalajara y sabemos cómo diseñar soluciones digitales que realmente funcionen para profesionales como tú.
 
-No esperes más para darle a tu consulta la visibilidad que merece. Te invitamos a solicitar una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu futura página web y ver cómo podemos transformar tu presencia digital. Si tienes preguntas o quieres platicar sobre tu proyecto, contáctanos en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html). Estamos aquí para ayudarte a crecer.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

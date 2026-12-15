@@ -125,4 +125,4 @@ Dejar de contestar “¿cómo va mi pedido?” por WhatsApp no es un sueño inal
 
 Si estás listo para transformar la manera en que te comunicas con tus clientes y darle a tu negocio de Guadalajara la eficiencia y la imagen profesional que merece, hablemos. En VonoaWeb, estamos listos para ayudarte a diseñar el portal de clientes perfecto para ti.
 
-Pide una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

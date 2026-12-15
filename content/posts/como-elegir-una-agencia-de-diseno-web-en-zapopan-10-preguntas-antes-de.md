@@ -118,4 +118,4 @@ Seleccionar la agencia de diseño web adecuada en Zapopan o Guadalajara es una d
 
 En VonoaWeb, nos encanta platicar con dueños de negocios como tú. Queremos entender tus sueños y ayudarte a convertirlos en una presencia digital impactante.
 
-Si estás listo para dar el siguiente paso, te invitamos a solicitar una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu página web. Es una excelente forma de ver cómo podemos plasmar tu visión. O si prefieres, [contáctanos](https://vonoaweb.com/contacto.html) directamente para resolver cualquier duda. ¡Estamos aquí para ayudarte a crecer!
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).

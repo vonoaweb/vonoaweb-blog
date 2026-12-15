@@ -105,4 +105,4 @@ Tu boutique de ropa tiene una historia que contar y prendas que enamoran. Permí
 
 No dejes que tu boutique se quede atrás en la carrera digital. Es el momento de darle a tu negocio la plataforma que se merece para crecer y prosperar.
 
-Contáctanos hoy mismo y pide una [maqueta gratis](https://vonoaweb.com/maqueta-gratis.html) de tu futura página web. Es una excelente manera de visualizar cómo VonoaWeb puede transformar tu presencia en línea. O si prefieres, escríbenos a [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html) y platícanos sobre tu proyecto. Estamos listos para ayudarte a destacar.
+¿Quieres saber dónde estás perdiendo clientes hoy en Google, ChatGPT y WhatsApp? Solicita gratis un [video-diagnóstico de 5 minutos](https://vonoaweb.com/maqueta-gratis.html) con tu plan de acción por escrito, o contáctanos directamente en [vonoaweb.com/contacto.html](https://vonoaweb.com/contacto.html).
