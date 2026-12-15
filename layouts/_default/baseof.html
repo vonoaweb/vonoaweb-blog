@@ -16,7 +16,8 @@
   <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  {{ with .Params.image }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
+  {{ with .Params.image }}<meta property="og:image" content="{{ . | absURL }}">
+  <meta property="og:image:alt" content="{{ $.Params.imageAlt | default $.Title }}">{{ end }}
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="Blog VonoaWeb">
 
@@ -24,7 +25,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ .Title }}">
   <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
-  {{ with .Params.image }}<meta name="twitter:image" content="{{ . | absURL }}">{{ end }}
+  {{ with .Params.image }}<meta name="twitter:image" content="{{ . | absURL }}">
+  <meta name="twitter:image:alt" content="{{ $.Params.imageAlt | default $.Title }}">{{ end }}
 
   {{/* Datos estructurados. Se arman como mapa y se pasan por jsonify para que
        un titulo con comillas no rompa el JSON. El publisher apunta al
@@ -83,7 +85,7 @@
   fbq('init','{{ . }}');
   fbq('track','PageView');
   </script>
-  <noscript><img height="1" width="1" style="display:none"
+  <noscript><img height="1" width="1" alt="" style="display:none"
   src="https://www.facebook.com/tr?id={{ . }}&ev=PageView&noscript=1"/></noscript>
   {{ end }}
 
