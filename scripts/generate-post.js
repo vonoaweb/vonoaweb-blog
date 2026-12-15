@@ -260,11 +260,12 @@ function alreadyPublishedOn(dateStr) {
 }
 
 function slugify(text) {
-  return text.toLowerCase()
-    .normalize('NFD').replace(/[̀-ͯ]/g, '')
+  const s = text.toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/[^a-z0-9]+/g, '-')
-    .replace(/(^-|-$)/g, '')
-    .substring(0, 70);
+    .replace(/(^-|-$)/g, '');
+  if (s.length <= 70) return s;
+  return s.substring(0, 70).replace(/-[^-]*$/, '').replace(/-+$/, '');
 }
 
 // Un tema es elegible si no tiene "season", o si el mes actual está en su temporada

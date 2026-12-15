@@ -1,17 +1,21 @@
 {{ define "main" }}
 <article class="post-single">
 
-  <!-- Breadcrumb SEO -->
+  <!-- Breadcrumb SEO alineado con JSON-LD (sin enlazar a /tags/ noindex) -->
   <nav class="breadcrumb container" aria-label="Breadcrumb">
+    <a href="https://vonoaweb.com/">Inicio</a>
+    <span>/</span>
     <a href="{{ "" | relURL }}">Blog</a>
     <span>/</span>
-    {{ with (index .Params.tags 0) }}<a href="/tags/{{ . | urlize }}/">{{ . }}</a><span>/</span>{{ end }}
-    <span class="current">{{ .Title | truncate 50 }}</span>
+    <span class="current">{{ .Title | truncate 55 }}</span>
   </nav>
 
   <header class="post-header container">
+    {{ $meses := slice "" "enero" "febrero" "marzo" "abril" "mayo" "junio" "julio" "agosto" "septiembre" "octubre" "noviembre" "diciembre" }}
     <div class="post-meta">
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 de January de 2006" }}</time>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Day }} de {{ index $meses (int .Date.Month) }} de {{ .Date.Year }}</time>
+      <span class="sep">·</span>
+      <span>Por Fernando González</span>
       <span class="sep">·</span>
       <span>{{ math.Round (div (countwords .Content) 200.0) }} min de lectura</span>
     </div>

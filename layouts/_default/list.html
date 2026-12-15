@@ -10,10 +10,11 @@
 <section class="section">
   <div class="container">
     <div class="posts-grid">
-      {{ $pages := .Pages }}
-      {{ if .IsHome }}{{ $pages = where site.RegularPages "Section" "posts" }}{{ end }}
-      {{ range $pages.ByDate.Reverse }}
-      {{ if not .Params.draft }}
+      {{ $mesesCortos := slice "" "ene" "feb" "mar" "abr" "may" "jun" "jul" "ago" "sep" "oct" "nov" "dic" }}
+      {{ $pages := where .Pages "Params.draft" "ne" true }}
+      {{ if .IsHome }}{{ $pages = where (where site.RegularPages "Section" "posts") "Params.draft" "ne" true }}{{ end }}
+      {{ $paginator := .Paginate $pages.ByDate.Reverse }}
+      {{ range $paginator.Pages }}
       {{ $post := . }}
       <article class="post-card reveal">
         <a href="{{ .Permalink }}">
@@ -26,7 +27,7 @@
           {{ end }}
           <div class="post-card-body">
             <div class="post-card-meta">
-              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>
+              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Day }} {{ index $mesesCortos (int .Date.Month) }} {{ .Date.Year }}</time>
               {{ range first 2 .Params.tags }}
               <span class="chip-tag">{{ . }}</span>
               {{ end }}
@@ -37,7 +38,6 @@
           </div>
         </a>
       </article>
-      {{ end }}
       {{ end }}
     </div>
 
