@@ -106,11 +106,11 @@ La respuesta, como casi siempre en el mundo digital, es: depende de tus necesida
 
 Elegir la plataforma es solo el primer paso. Lo crucial es cómo se implementa y cómo se potencia tu tienda. En VonoaWeb, entendemos el mercado de Guadalajara y Zapopan. No solo te ayudamos a elegir la plataforma adecuada, sino que la construimos y la hacemos crecer.
 
-Ofrecemos el desarrollo de tu [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) desde $10,500 (pago único, IVA no incluido), ya sea en Shopify o WooCommerce. Nos aseguramos de que tu tienda no solo sea funcional, sino que también esté optimizada para vender.
+Ofrecemos el desarrollo de tu [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) desde $14,900 (pago único, IVA no incluido), ya sea en Shopify o WooCommerce. Nos aseguramos de que tu tienda no solo sea funcional, sino que también esté optimizada para vender.
 
 Pero ir más allá de la tienda es fundamental. De nada sirve tener la mejor plataforma si nadie te encuentra. Por eso, en VonoaWeb también te apoyamos con:
 
-*   **[SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html):** Para que tus clientes en Guadalajara y más allá te encuentren. Desde $4,500 al mes (el presupuesto de anuncios se paga aparte).
+*   **[SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html):** Para que tus clientes en Guadalajara y más allá te encuentren. Desde $4,900 al mes (el presupuesto de anuncios se paga aparte).
 *   **[Automatización de procesos](https://vonoaweb.com/automatizacion-de-procesos.html):** Optimizamos tareas repetitivas en tu negocio para que ahorres tiempo y dinero. Desde $2,999 de instalación + $1,999 al mes por automatización.
 *   **[Chatbot con IA para WhatsApp](https://vonoaweb.com/chatbot-whatsapp-ia.html):** Un asistente virtual que atiende a tus clientes 24/7 y libera a tu equipo. Desde $4,999 de instalación + $2,999 al mes.
 *   **[Software a la medida](https://vonoaweb.com/software-a-la-medida.html):** Si tu negocio tiene necesidades únicas que ninguna plataforma cubre, desarrollamos soluciones específicas para ti. El código es tuyo, sin rentas mensuales.

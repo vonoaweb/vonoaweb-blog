@@ -52,7 +52,7 @@ WhatsApp funciona mejor como canal de soporte y confirmación que como libreta d
 
 Una solución ideal para panaderías y negocios gastronómicos son las [páginas web para restaurantes](https://vonoaweb.com/paginas-web-para-restaurantes.html) o una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) sencilla donde el usuario elige el tamaño, el sabor, selecciona si recoge en sucursal o pide a domicilio, y paga en línea.
 
-En VonoaWeb desarrollamos tiendas en línea completas en pago único desde $10,500 pesos (más IVA), sin rentas forzosas por plataforma.
+En VonoaWeb desarrollamos tiendas en línea completas en pago único desde $14,900 pesos (más IVA), sin rentas forzosas por plataforma.
 
 Cuando el cliente compra en tu página, el pedido llega limpio, pagado y estructurado a tu sistema, y WhatsApp queda solo para enviar el mensaje automático de: *"Tu pedido #124 está en el horno y listo para entrega"*.
 
@@ -99,7 +99,7 @@ Aplica estas medidas operativas antes de abrir la preventa:
 
 En VonoaWeb ayudamos a negocios locales de Zapopan y toda la ZMG a digitalizar sus ventas para que las temporadas altas sean de ganancia real y no de estrés operativo.
 
-Contamos con paquetes de páginas web en pago único desde $5,200 en plan Impulso, $7,400 en Presencia Pro y $10,500 para tiendas en línea (precios más IVA, consulta todos nuestros [precios](https://vonoaweb.com/precios.html)).
+Contamos con paquetes de páginas web en pago único desde $5,900 en plan Landing Express, $9,900 en Sistema Web Activo y $14,900 para tiendas en línea (precios más IVA, consulta todos nuestros [precios](https://vonoaweb.com/precios.html)).
 
 Si tu operación requiere funciones personalizadas para cocina, rutas de reparto y control de inventario, diseñamos [software a la medida](https://vonoaweb.com/software-a-la-medida.html) con cotización personalizada: pagas una sola vez, el código te pertenece y te olvidas de rentas mensuales.
 

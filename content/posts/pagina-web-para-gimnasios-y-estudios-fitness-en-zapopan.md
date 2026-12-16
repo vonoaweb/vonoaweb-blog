@@ -72,4 +72,4 @@ La página web de un gimnasio o estudio en Zapopan debe hacer fácil lo que el c
 
 Complementa tu sitio con un perfil de Google Business bien cuidado, porque muchas personas buscan "gimnasio cerca de mí" antes de decidir. Lee [cómo aparecer en las búsquedas cerca de mí](/posts/como-aparecer-en-las-busquedas-cerca-de-mi-en-guadalajara/).
 
-En VonoaWeb hacemos páginas web desde $5,200 MXN en un solo pago. Revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb hacemos páginas web desde $5,900 MXN en un solo pago. Revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html).

@@ -95,16 +95,11 @@ La IA no es ciencia ficción, es una herramienta práctica que puede transformar
 
 En VonoaWeb entendemos que cada negocio es único. Por eso, ofrecemos diferentes soluciones que se adaptan a tus necesidades y presupuesto. Aquí te mostramos cómo nuestras opciones pueden beneficiar a tu salón o estética:
 
-| Característica                 | Plan Impulso (desde $5,200)                               | Plan Presencia Pro (desde $7,400)                             | Tienda en Línea (desde $10,500)                                 |
-| :----------------------------- | :-------------------------------------------------------- | :------------------------------------------------------------ | :-------------------------------------------------------------- |
-| **Objetivo principal**         | Establecer presencia online básica                        | Presencia profesional con funcionalidades avanzadas          | Vender productos directamente desde tu web                     |
-| **Páginas incluidas**          | Inicio, Servicios, Contacto, Galería                      | Inicio, Servicios, Contacto, Galería, Blog, Quiénes somos     | Todas las de Presencia Pro + páginas de producto, carrito, pago |
-| **Galería de trabajos**        | Sí                                                        | Sí, más robusta                                               | Sí                                                              |
-| **Sistema de reservas online** | Integración con sistemas externos (ej. Calendly)          | **Integrado y personalizable**                                | Integrado y personalizable                                      |
-| **Blog / Artículos**           | No                                                        | Sí, para contenido de valor (tips de belleza, etc.)           | Sí                                                              |
-| **Venta de productos**         | No                                                        | No                                                            | **Sí, con pasarela de pago y gestión de inventario**            |
-| **Chatbot con IA (opcional)**  | Compatible (instalación $4,999 + $2,999/mes)              | Compatible (instalación $4,999 + $2,999/mes)                  | Compatible (instalación $4,999 + $2,999/mes)                    |
-| **Ideal para**                 | Salones nuevos o con presupuesto limitado que buscan visibilidad | Salones establecidos que buscan automatizar citas y crecer | Salones que además venden productos de belleza, cosméticos, etc. |
+| Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
+| :--- | :--- | :--- | :--- |
+| **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
+| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
+| **Tienda en línea** | Desde $14,900 pago único | WooCommerce o Shopify, pasarelas de pago, SEO técnico y analíticas | Vender productos en línea |
 
 Puedes revisar nuestros [precios](https://vonoaweb.com/precios.html) y [servicios](https://vonoaweb.com/servicios.html) a detalle en nuestra web.
 
@@ -112,9 +107,9 @@ Puedes revisar nuestros [precios](https://vonoaweb.com/precios.html) y [servicio
 
 En VonoaWeb, ofrecemos soluciones transparentes y sin sorpresas. Nuestras páginas web en pago único significan que el sitio es tuyo desde el día uno.
 
-*   Para una presencia esencial, nuestro plan [Impulso](https://vonoaweb.com/precios.html) parte desde $5,200 (IVA no incluido).
-*   Si buscas funcionalidades avanzadas como un sistema de reservas integrado, el plan [Presencia Pro](https://vonoaweb.com/precios.html) inicia desde $7,400 (IVA no incluido).
-*   Si tu salón también vende productos y quieres hacerlo online, una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) tiene un costo desde $10,500 (IVA no incluido).
+*   Para una presencia esencial, nuestro plan [Landing Express](https://vonoaweb.com/precios.html) parte desde $5,900 (IVA no incluido).
+*   Si quieres más secciones, tus textos redactados por nosotros y un cotizador a WhatsApp, el plan [Sistema Web Activo](https://vonoaweb.com/precios.html) inicia desde $9,900 (IVA no incluido).
+*   Si tu salón también vende productos y quieres hacerlo online, una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) tiene un costo desde $14,900 (IVA no incluido).
 *   Para automatizar tu atención al cliente, nuestro [Asistente IA para WhatsApp](https://vonoaweb.com/chatbot-whatsapp-ia.html) tiene un costo de instalación de $4,999 y una mensualidad de $2,999 (IVA no incluido).
 *   Si tus necesidades son muy específicas, como un sistema de gestión de inventario o empleados, podemos desarrollar [software a la medida](https://vonoaweb.com/software-a-la-medida.html). Se cotiza de forma personalizada, se paga una sola vez y el código es del cliente, sin rentas mensuales ni licencias por usuario.
 

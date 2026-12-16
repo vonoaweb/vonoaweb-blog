@@ -92,4 +92,4 @@ Estas decisiones se pueden aplicar en cualquier negocio de servicios con citas:
 
 Una estética, un consultorio o un estudio no necesita un sitio enorme: necesita uno que responda las preguntas de sus clientes y les permita agendar sin llamar. Esa combinación libera tiempo del equipo y ayuda a llenar la agenda.
 
-En VonoaWeb hacemos páginas web para negocios de servicios desde $5,200 MXN en un solo pago. Revisa [precios](https://vonoaweb.com/precios.html), lee cómo [automatizar el agendamiento de citas](/posts/como-automatizar-el-agendamiento-de-citas-en-tu-negocio-sin-contratar-/) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb hacemos páginas web para negocios de servicios desde $5,900 MXN en un solo pago. Revisa [precios](https://vonoaweb.com/precios.html), lee cómo [automatizar el agendamiento de citas](/posts/como-automatizar-el-agendamiento-de-citas-en-tu-negocio-sin-contratar-/) o [escríbenos](https://vonoaweb.com/contacto.html).

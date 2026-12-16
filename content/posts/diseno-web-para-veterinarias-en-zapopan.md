@@ -69,4 +69,4 @@ Las preguntas de los clientes no respetan horarios: "¿cuánto cuesta la vacuna?
 
 Una veterinaria en Zapopan compite por la confianza de los dueños de mascotas. Un sitio web claro, con urgencias visibles, servicios explicados, agenda en línea, reseñas y buena presencia en Google te ayuda a ganarla, y a que te encuentren justo cuando te necesitan.
 
-En VonoaWeb hacemos páginas web para clínicas desde $5,200 MXN en un solo pago, y asistentes con IA para WhatsApp desde $4,999 MXN más $2,999 al mes. Revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html) para platicar de tu clínica.
+En VonoaWeb hacemos páginas web para clínicas desde $5,900 MXN en un solo pago, y asistentes con IA para WhatsApp desde $4,999 MXN más $2,999 al mes. Revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html) para platicar de tu clínica.

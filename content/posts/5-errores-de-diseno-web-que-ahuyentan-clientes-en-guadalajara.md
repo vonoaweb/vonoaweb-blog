@@ -88,4 +88,4 @@ Antes de escribirte, un cliente de Guadalajara quiere saber que eres un negocio 
 
 Los cinco errores tienen algo en común: obligan al cliente a esforzarse de más. Un sitio que no se ve bien en celular, que tarda en cargar, que tiene información vieja, que no dice qué hacer y que no inspira confianza pierde clientes en silencio, aunque reciba visitas.
 
-Revisa tu página con esta lista desde tu propio celular. Si encuentras dos o más de estos problemas, probablemente te convenga un [rediseño](/posts/rediseno-web-cuando-vale-la-pena-renovar-tu-sitio/). En VonoaWeb hacemos [páginas web para PYMES](https://vonoaweb.com/servicios.html) desde $5,200 MXN en un solo pago; [escríbenos](https://vonoaweb.com/contacto.html) y te decimos qué corregir primero.
+Revisa tu página con esta lista desde tu propio celular. Si encuentras dos o más de estos problemas, probablemente te convenga un [rediseño](/posts/rediseno-web-cuando-vale-la-pena-renovar-tu-sitio/). En VonoaWeb hacemos [páginas web para PYMES](https://vonoaweb.com/servicios.html) desde $5,900 MXN en un solo pago; [escríbenos](https://vonoaweb.com/contacto.html) y te decimos qué corregir primero.

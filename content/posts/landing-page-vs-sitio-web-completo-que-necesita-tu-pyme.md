@@ -84,4 +84,4 @@ Muchas PYMES empiezan con una landing page bien hecha y la convierten en un siti
 
 Una landing page es una herramienta enfocada para una sola acción; un sitio web completo es la casa digital de tu negocio. No compiten: muchas veces se complementan. Elige según lo que quieres lograr en los próximos meses.
 
-En VonoaWeb nuestro plan Impulso ($5,200 MXN, hasta 3 secciones) funciona muy bien como primer paso, y Presencia Pro ($7,400 MXN, hasta 6 secciones) cubre un sitio completo. Revisa [precios](https://vonoaweb.com/precios.html), lee [cuánto cuesta una página web en Guadalajara](/posts/cuanto-cuesta-pagina-web-guadalajara-2026/) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb nuestro plan Landing Express ($5,900 MXN, 1 página con hasta 3 secciones) funciona muy bien como primer paso, y Sistema Web Activo ($9,900 MXN, hasta 5 secciones o páginas) cubre un sitio completo. Revisa [precios](https://vonoaweb.com/precios.html), lee [cuánto cuesta una página web en Guadalajara](/posts/cuanto-cuesta-pagina-web-guadalajara-2026/) o [escríbenos](https://vonoaweb.com/contacto.html).

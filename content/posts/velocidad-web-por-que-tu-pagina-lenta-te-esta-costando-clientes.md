@@ -68,4 +68,4 @@ Si tu sitio es lento, este es un buen orden para atacar el problema:
 
 Una página lenta te cuesta clientes todos los días, aunque no lo veas: personas que dieron clic, esperaron unos segundos y se fueron con tu competencia. Medir la velocidad es gratis y muchas de las mejoras más importantes, como optimizar imágenes, se pueden hacer sin rehacer tu sitio.
 
-En VonoaWeb construimos páginas rápidas desde el inicio, con imágenes optimizadas y hosting incluido, desde $5,200 MXN en un solo pago. Si quieres que revisemos por qué tu sitio carga lento, [escríbenos](https://vonoaweb.com/contacto.html) o consulta nuestros [servicios](https://vonoaweb.com/servicios.html).
+En VonoaWeb construimos páginas rápidas desde el inicio, con imágenes optimizadas y hosting incluido, desde $5,900 MXN en un solo pago. Si quieres que revisemos por qué tu sitio carga lento, [escríbenos](https://vonoaweb.com/contacto.html) o consulta nuestros [servicios](https://vonoaweb.com/servicios.html).

@@ -95,4 +95,4 @@ Un hosting de calidad debe garantizar un "uptime" (tiempo de actividad) de al me
 
 El hosting más barato no siempre es el mejor negocio: un sitio lento o que se cae con frecuencia te cuesta clientes y posiciones en Google. Para una PYME en México, lo importante es velocidad, respaldos, SSL incluido y un soporte que conteste.
 
-Si no quieres preocuparte por esto, en VonoaWeb nuestras páginas web incluyen hosting y dominio desde $5,200 MXN en un solo pago, o las instalamos en el hosting que ya tengas. Revisa los detalles en [precios](https://vonoaweb.com/precios.html), lee por qué [la velocidad web te cuesta clientes](/posts/velocidad-web-por-que-tu-pagina-lenta-te-esta-costando-clientes/) o [escríbenos](https://vonoaweb.com/contacto.html).
+Si no quieres preocuparte por esto, en VonoaWeb nuestras páginas web incluyen hosting y dominio desde $5,900 MXN en un solo pago, o las instalamos en el hosting que ya tengas. Revisa los detalles en [precios](https://vonoaweb.com/precios.html), lee por qué [la velocidad web te cuesta clientes](/posts/velocidad-web-por-que-tu-pagina-lenta-te-esta-costando-clientes/) o [escríbenos](https://vonoaweb.com/contacto.html).

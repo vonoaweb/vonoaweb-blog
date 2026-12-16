@@ -44,7 +44,7 @@ Una tienda en línea te ofrece:
 *   **Mayor personalización:** Tu marca brilla con un diseño único, como los que creamos en VonoaWeb.
 *   **Integración con otros sistemas:** CRM, marketing digital, logística.
 
-Puedes usar tu tienda en línea como la base principal de tu catálogo, y luego compartir enlaces directos a productos específicos por WhatsApp. Así, los clientes obtienen lo mejor de ambos mundos: la inmediatez del chat y la riqueza de tu e-commerce. En VonoaWeb, nuestras tiendas en línea empiezan desde $10,500 en pago único, ofreciéndote control total sobre tu negocio digital.
+Puedes usar tu tienda en línea como la base principal de tu catálogo, y luego compartir enlaces directos a productos específicos por WhatsApp. Así, los clientes obtienen lo mejor de ambos mundos: la inmediatez del chat y la riqueza de tu e-commerce. En VonoaWeb, nuestras tiendas en línea empiezan desde $14,900 en pago único, ofreciéndote control total sobre tu negocio digital.
 
 ## Integrando Pagos en Línea para Cierre Rápido
 
@@ -89,7 +89,7 @@ Al liberar a tu equipo de tareas repetitivas, pueden enfocarse en cierres de ven
 
 1.  **Configura tu perfil de WhatsApp Business:** Completa toda la información, foto de perfil profesional y mensajes automáticos.
 2.  **Crea tu catálogo en WhatsApp:** Sube fotos de alta calidad, descripciones claras y precios. Manténlo actualizado.
-3.  **Considera una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html):** Si tu inventario es grande, una web te dará más control y profesionalismo. Puedes empezar con nuestra opción "Tienda en Línea" desde $10,500.
+3.  **Considera una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html):** Si tu inventario es grande, una web te dará más control y profesionalismo. Puedes empezar con nuestra opción "Tienda en Línea" desde $14,900.
 4.  **Elige tus métodos de pago:** Integra links de pago o una pasarela si tienes e-commerce. Ten a la mano tus datos para transferencias SPEI.
 5.  **Promociona tu WhatsApp:** Incluye el número en tu [página web](https://vonoaweb.com/servicios.html), redes sociales, tarjetas de presentación y Google My Business.
 6.  **Implementa un [chatbot con IA para WhatsApp](https://vonoaweb.com/chatbot-whatsapp-ia.html):** Para automatizar y escalar tu atención al cliente. En VonoaWeb te podemos ayudar con esto.
@@ -107,9 +107,9 @@ Al manejar datos de clientes y transacciones, la seguridad es primordial. Asegú
 
 En VonoaWeb, entendemos que cada negocio en Guadalajara es único. Por eso, ofrecemos soluciones escalables para que puedas empezar a vender por WhatsApp de manera efectiva:
 
-*   **Página web sencilla (Impulso):** Desde $5,200 (pago único), ideal para tener presencia y enlazar a tu WhatsApp.
-*   **Página web profesional (Presencia Pro):** Desde $7,400 (pago único), con más secciones y diseño personalizado para proyectar tu marca.
-*   **Tienda en Línea:** Desde $10,500 (pago único), la solución completa para gestionar tu catálogo, inventario y recibir pagos directamente. Es el complemento ideal para vender por WhatsApp.
+*   **Página web sencilla (Landing Express):** Desde $5,900 (pago único), ideal para tener presencia y enlazar a tu WhatsApp.
+*   **Página web profesional (Sistema Web Activo):** Desde $9,900 (pago único), con más secciones y diseño personalizado para proyectar tu marca.
+*   **Tienda en Línea:** Desde $14,900 (pago único), la solución completa para gestionar tu catálogo, inventario y recibir pagos directamente. Es el complemento ideal para vender por WhatsApp.
 *   **Asistente IA para WhatsApp:** $4,999 de instalación y $2,999 mensuales para automatizar tu atención al cliente 24/7.
 *   **Software a la medida:** Si tus necesidades son muy específicas, podemos desarrollar una solución personalizada que se integre con WhatsApp y tus sistemas existentes. Se paga una sola vez y el código es tuyo, sin rentas ni licencias.
 

@@ -100,4 +100,4 @@ En 2026, tu página web es el único lugar en internet que realmente controlas: 
 
 No necesitas empezar con algo enorme. Una página bien hecha, rápida y con botón de WhatsApp ya marca la diferencia frente a negocios que solo tienen redes sociales.
 
-En VonoaWeb hacemos páginas web para PYMES desde $5,200 MXN en un solo pago, con hosting y dominio incluidos. Revisa [precios](https://vonoaweb.com/precios.html), lee [cuánto cuesta una página web en Guadalajara](/posts/cuanto-cuesta-pagina-web-guadalajara-2026/) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb hacemos páginas web para PYMES desde $5,900 MXN en un solo pago, con hosting y dominio incluidos. Revisa [precios](https://vonoaweb.com/precios.html), lee [cuánto cuesta una página web en Guadalajara](/posts/cuanto-cuesta-pagina-web-guadalajara-2026/) o [escríbenos](https://vonoaweb.com/contacto.html).

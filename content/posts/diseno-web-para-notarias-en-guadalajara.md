@@ -85,4 +85,4 @@ Un sitio web moderno va más allá de la información estática. Puede ser una h
 
 Una notaría en Guadalajara transmite seriedad en persona; su sitio web debe hacer lo mismo. Información clara sobre trámites y requisitos, datos de contacto completos, ubicación y una forma sencilla de pedir cita ahorran tiempo al equipo y a los clientes.
 
-En VonoaWeb diseñamos sitios para servicios profesionales desde $5,200 MXN en un solo pago. Revisa nuestros [servicios](https://vonoaweb.com/servicios.html), lee qué debe tener el [sitio de un despacho de abogados](/posts/diseno-web-para-despachos-de-abogados-en-guadalajara/) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb diseñamos sitios para servicios profesionales desde $5,900 MXN en un solo pago. Revisa nuestros [servicios](https://vonoaweb.com/servicios.html), lee qué debe tener el [sitio de un despacho de abogados](/posts/diseno-web-para-despachos-de-abogados-en-guadalajara/) o [escríbenos](https://vonoaweb.com/contacto.html).

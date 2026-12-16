@@ -32,7 +32,7 @@ Para que la IA considere tu negocio una opción viable, y mejor aún, una recome
 La base de todo es la claridad y la coherencia. Piensa en tu negocio como un libro abierto para la IA.
 
 *   **Google My Business (Perfil de Empresa en Google):** Es tu carta de presentación digital. Asegúrate de que toda la información esté 100% actualizada: horarios, dirección exacta (por ejemplo, "a unos pasos de la Glorieta Minerva"), número de teléfono, servicios y fotos de alta calidad. Es lo primero que la IA revisará para datos locales.
-*   **Tu Página Web:** Debe ser la fuente de la verdad para tu negocio. Necesita ser rápida, responsiva (que se vea bien en cualquier dispositivo), y con contenido claro sobre tus productos o servicios. Una [página web de VonoaWeb](https://vonoaweb.com/precios.html) desde $5,200 (Impulso) o $7,400 (Presencia Pro) te asegura esta base sólida.
+*   **Tu Página Web:** Debe ser la fuente de la verdad para tu negocio. Necesita ser rápida, responsiva (que se vea bien en cualquier dispositivo), y con contenido claro sobre tus productos o servicios. Una [página web de VonoaWeb](https://vonoaweb.com/precios.html) desde $5,900 (Landing Express) o $9,900 (Sistema Web Activo) te asegura esta base sólida.
 *   **Directorios Locales y Especializados:** Estar en directorios como Yelp, Páginas Amarillas, Foursquare, o incluso directorios de cámaras empresariales de Jalisco, añade credibilidad. Cada mención consistente ayuda a la IA a verificar tu existencia y datos.
 *   **Redes Sociales:** Mantén tus perfiles activos y con información coherente con tu web y Google My Business. La IA no solo busca datos, sino también actividad y engagement.
 
@@ -69,7 +69,7 @@ Más allá de lo básico, hay técnicas que te permiten "hablar" directamente co
 Esto es como poner etiquetas a tu información para que la IA la entienda sin ambigüedades.
 
 *   **Qué es:** El Schema Markup es un código especial que añades a tu página web para describir tu negocio de forma específica. Por ejemplo, le dices a la IA que eres un "restaurante", cuál es tu "tipo de cocina", tu "dirección", "horario de atención", etc.
-*   **Por qué es crucial:** Ayuda a la IA a categorizar tu negocio y a mostrar "fragmentos enriquecidos" en los resultados de búsqueda. Si tienes una tienda en línea, el Schema puede detallar precios, disponibilidad y calificaciones de productos, potenciando tu [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) desde $10,500.
+*   **Por qué es crucial:** Ayuda a la IA a categorizar tu negocio y a mostrar "fragmentos enriquecidos" en los resultados de búsqueda. Si tienes una tienda en línea, el Schema puede detallar precios, disponibilidad y calificaciones de productos, potenciando tu [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) desde $14,900.
 *   **Ejemplo:** Un usuario busca "clínica dental con servicio de urgencias en Zapopan". Si tu sitio tiene datos estructurados de "clínica dental", "servicios de urgencia" y tu ubicación, la IA lo entenderá perfectamente.
 
 ### 2. FAQ y Contenido Conversacional

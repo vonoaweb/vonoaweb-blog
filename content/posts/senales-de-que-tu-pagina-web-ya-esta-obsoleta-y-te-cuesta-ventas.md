@@ -63,4 +63,4 @@ Si no sabes cuántas personas visitan tu página, de dónde llegan ni cuántas t
 
 Una página web obsoleta no siempre se nota a simple vista, pero se nota en las ventas: menos mensajes, visitantes que se van rápido y clientes que eligen a la competencia. Si reconoces dos o más de estas señales en tu sitio, es buen momento para actualizarlo.
 
-Lee [cuándo vale la pena un rediseño](/posts/rediseno-web-cuando-vale-la-pena-renovar-tu-sitio/) para decidir el siguiente paso. En VonoaWeb hacemos páginas web modernas desde $5,200 MXN en un solo pago; revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html).
+Lee [cuándo vale la pena un rediseño](/posts/rediseno-web-cuando-vale-la-pena-renovar-tu-sitio/) para decidir el siguiente paso. En VonoaWeb hacemos páginas web modernas desde $5,900 MXN en un solo pago; revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html).

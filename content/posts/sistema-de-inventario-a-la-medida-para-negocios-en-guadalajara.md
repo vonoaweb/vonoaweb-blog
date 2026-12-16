@@ -90,7 +90,7 @@ Nos sentamos contigo, escuchamos tus desafíos y tus metas. Luego, nuestro equip
 
 Una ventaja clave de trabajar con VonoaWeb es nuestra filosofía de precios para software a la medida: te ofrecemos una cotización personalizada. Se paga una sola vez y lo más importante, el código es completamente tuyo. No hay rentas mensuales ni licencias por usuario que te aten. Tú eres el dueño de tu inversión.
 
-Además del software a la medida, ofrecemos otros [servicios](https://vonoaweb.com/servicios.html) que pueden complementar tu estrategia digital. Por ejemplo, si necesitas una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) para vender tus productos, podemos integrarla perfectamente con tu nuevo sistema de inventario. Nuestras tiendas en línea tienen precios desde $10,500 en pago único.
+Además del software a la medida, ofrecemos otros [servicios](https://vonoaweb.com/servicios.html) que pueden complementar tu estrategia digital. Por ejemplo, si necesitas una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) para vender tus productos, podemos integrarla perfectamente con tu nuevo sistema de inventario. Nuestras tiendas en línea tienen precios desde $14,900 en pago único.
 
 ### Integración Inteligente: Más Allá del Inventario
 

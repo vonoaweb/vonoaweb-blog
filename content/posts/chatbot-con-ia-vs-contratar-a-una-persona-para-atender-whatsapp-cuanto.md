@@ -123,7 +123,7 @@ La elección depende de tus necesidades y presupuesto, pero la tendencia es clar
 1.  **Chatbot para Primer Contacto:** Resuelve el 80% de las consultas básicas.
 2.  **Agente Humano para Casos Complejos:** El chatbot escala las conversaciones difíciles a un humano. Así, tu personal se enfoca en lo que realmente importa: cerrar ventas o resolver problemas que requieren empatía.
 
-Un chatbot no es un reemplazo de tu equipo, sino una herramienta potente que lo potencia. Libera a tu gente de tareas repetitivas para que se concentren en el crecimiento estratégico de tu negocio. Si ya tienes una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) o estás pensando en crearla (en VonoaWeb las hacemos desde $10,500 MXN), un chatbot es el complemento perfecto para atender las dudas sobre tus productos.
+Un chatbot no es un reemplazo de tu equipo, sino una herramienta potente que lo potencia. Libera a tu gente de tareas repetitivas para que se concentren en el crecimiento estratégico de tu negocio. Si ya tienes una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) o estás pensando en crearla (en VonoaWeb las hacemos desde $14,900 MXN), un chatbot es el complemento perfecto para atender las dudas sobre tus productos.
 
 Si buscas soluciones tecnológicas a la medida para tu negocio, recuerda que en VonoaWeb también creamos [software a la medida](https://vonoaweb.com/software-a-la-medida.html) para automatizar procesos específicos, sin rentas mensuales ni licencias por usuario.
 

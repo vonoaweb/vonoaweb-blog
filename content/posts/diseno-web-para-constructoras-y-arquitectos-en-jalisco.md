@@ -81,4 +81,4 @@ Te explicamos más en nuestra [guía de SEO local en Guadalajara](/posts/seo-loc
 
 Para una constructora o un despacho de arquitectura en Jalisco, el sitio web es la vitrina de su trabajo y una herramienta para atraer proyectos. Un portafolio bien presentado, servicios claros, un proceso explicado y una forma sencilla de solicitar cotización hacen la diferencia frente a la competencia.
 
-En VonoaWeb hacemos páginas web profesionales desde $5,200 MXN en un solo pago, con hosting y dominio incluidos. Conoce nuestro [portafolio](https://vonoaweb.com/portafolio.html), revisa los [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html) para platicar de tu proyecto.
+En VonoaWeb hacemos páginas web profesionales desde $5,900 MXN en un solo pago, con hosting y dominio incluidos. Conoce nuestro [portafolio](https://vonoaweb.com/portafolio.html), revisa los [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html) para platicar de tu proyecto.

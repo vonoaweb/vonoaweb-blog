@@ -73,7 +73,7 @@ El verdadero beneficio de no descuidar WhatsApp en diciembre se nota el primer l
 
 Mientras otros negocios abren sus persianas esperando a que el teléfono vuelva a sonar, quienes mantuvieron su canal activo llegan a una bandeja de entrada organizada, con citas agendadas y prospectos calificados listos para pagar.
 
-Si combinas una atención automatizada con una estrategia constante de [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html) (desde $4,500 al mes en VonoaWeb, más tu presupuesto publicitario), las personas que buscan tus servicios en Google durante las vacaciones se convierten en tus primeros clientes del año nuevo.
+Si combinas una atención automatizada con una estrategia constante de [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html) (desde $4,900 al mes en VonoaWeb, más tu presupuesto publicitario), las personas que buscan tus servicios en Google durante las vacaciones se convierten en tus primeros clientes del año nuevo.
 
 Tus vacaciones de diciembre deben servir para desconectar del estrés operativo, no para desconectar las ventas de tu empresa. Con las herramientas correctas, puedes disfrutar de los descansos decembrinos con la certeza de que tu negocio sigue generando oportunidades.
 

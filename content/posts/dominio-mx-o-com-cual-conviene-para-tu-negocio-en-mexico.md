@@ -102,9 +102,9 @@ Elegir el dominio es solo el primer paso. Una vez que tienes tu dirección digit
 Ofrecemos [servicios](https://vonoaweb.com/servicios.html) de diseño web que se adaptan a tus necesidades y presupuesto. Desde una página web de aterrizaje para un negocio nuevo hasta una robusta [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) para vender tus productos a todo México.
 
 Nuestras páginas web en pago único están diseñadas para darte resultados:
-*   **Impulso:** Desde $5,200, para quienes necesitan una presencia básica pero profesional.
-*   **Presencia Pro:** Desde $7,400, ideal para empresas que buscan más funcionalidades y un diseño personalizado.
-*   **Tienda en Línea:** Desde $10,500, para vender tus productos 24/7 y expandir tu alcance.
+*   **Landing Express:** Desde $5,900, para quienes necesitan una presencia básica pero profesional.
+*   **Sistema Web Activo:** Desde $9,900, ideal para empresas que buscan más funcionalidades y un diseño personalizado.
+*   **Tienda en Línea:** Desde $14,900, para vender tus productos 24/7 y expandir tu alcance.
 
 Puedes consultar todos nuestros [precios](https://vonoaweb.com/precios.html) y lo que incluyen.
 

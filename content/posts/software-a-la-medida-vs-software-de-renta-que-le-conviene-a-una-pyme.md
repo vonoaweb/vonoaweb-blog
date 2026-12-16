@@ -110,9 +110,9 @@ Incluso soluciones como nuestro [chatbot con IA para WhatsApp](https://vonoaweb.
 
 Más allá del software, recuerda que una buena estrategia digital es clave para cualquier PYME en Jalisco. El software es una herramienta, pero tu presencia en línea es tu tarjeta de presentación.
 
-En VonoaWeb, entendemos esto y ofrecemos [servicios](https://vonoaweb.com/servicios.html) que van desde la creación de tu [página web](https://vonoaweb.com/servicios.html) hasta soluciones avanzadas de IA. Puedes tener una [página web en pago único desde $5,200](https://vonoaweb.com/precios.html) con nuestro plan Impulso, o si necesitas algo más robusto, la Presencia Pro por $7,400.
+En VonoaWeb, entendemos esto y ofrecemos [servicios](https://vonoaweb.com/servicios.html) que van desde la creación de tu [página web](https://vonoaweb.com/servicios.html) hasta soluciones avanzadas de IA. Puedes tener una [página web en pago único desde $5,900](https://vonoaweb.com/precios.html) con nuestro plan Landing Express, o si necesitas algo más robusto, la Sistema Web Activo por $9,900.
 
-Si tu negocio vende productos, una [tienda en línea por $10,500](https://vonoaweb.com/tienda-en-linea.html) te abrirá las puertas al mercado digital. Y para llevar tu atención al cliente al siguiente nivel, nuestro Asistente IA tiene una instalación de $4,999 y una renta de $2,999 al mes.
+Si tu negocio vende productos, una [tienda en línea por $14,900](https://vonoaweb.com/tienda-en-linea.html) te abrirá las puertas al mercado digital. Y para llevar tu atención al cliente al siguiente nivel, nuestro Asistente IA tiene una instalación de $4,999 y una renta de $2,999 al mes.
 
 Te invitamos a explorar nuestro [portafolio](https://vonoaweb.com/portafolio.html) para que veas algunos de los proyectos exitosos que hemos desarrollado para empresas como la tuya.
 

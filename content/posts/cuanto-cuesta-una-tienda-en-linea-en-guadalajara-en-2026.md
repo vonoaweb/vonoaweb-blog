@@ -112,7 +112,7 @@ Se programa desde cero para necesidades muy específicas: integraciones con tu s
 
 ## ¿Cuánto cuesta con VonoaWeb?
 
-Nuestro plan de tienda en línea cuesta $10,500 MXN en un solo pago (IVA no incluido) e incluye tienda en WooCommerce, pasarelas de pago, carga de hasta 10 productos y analíticas. Los precios vigentes siempre están en nuestra página de [precios](https://vonoaweb.com/precios.html).
+Nuestro plan de tienda en línea cuesta $14,900 MXN en un solo pago (IVA no incluido) e incluye tienda en WooCommerce, pasarelas de pago y analíticas. Los precios vigentes siempre están en nuestra página de [precios](https://vonoaweb.com/precios.html).
 
 ## Conclusión
 

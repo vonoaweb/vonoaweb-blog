@@ -99,9 +99,9 @@ Una página web profesional y optimizada es la base para que GA4 tenga datos val
 
 En VonoaWeb, nos especializamos en crear páginas web que no solo lucen bien, sino que están diseñadas para convertir visitantes en clientes. Nuestros precios son transparentes y pensados para las PYMES de Guadalajara:
 
-*   **Página Web Impulso:** Desde $5,200 MXN (pago único, IVA no incluido). Ideal para empezar con una presencia sólida.
-*   **Página Web Presencia Pro:** Desde $7,400 MXN (pago único, IVA no incluido). Para negocios que buscan un sitio más robusto y funcional.
-*   **Tienda en Línea:** Desde $10,500 MXN (pago único, IVA no incluido). Si necesitas vender tus productos por internet.
+*   **Landing Express:** Desde $5,900 MXN (pago único, IVA no incluido). Ideal para empezar con una presencia sólida.
+*   **Sistema Web Activo:** Desde $9,900 MXN (pago único, IVA no incluido). Para negocios que buscan un sitio más robusto y funcional.
+*   **Tienda en Línea:** Desde $14,900 MXN (pago único, IVA no incluido). Si necesitas vender tus productos por internet.
 
 Puedes consultar todos nuestros [precios](https://vonoaweb.com/precios.html) y ver ejemplos de nuestro trabajo en nuestro [portafolio](https://vonoaweb.com/portafolio.html). Invertir en una web de calidad es invertir en tu capacidad de atraer clientes de manera efectiva.
 

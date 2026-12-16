@@ -83,8 +83,8 @@ El costo de mantener tu página web varía según varios factores clave.
 
 No es lo mismo mantener un blog personal que una tienda en línea con miles de productos.
 
-*   **Web Informativa (Ej. VonoaWeb Impulso o Presencia Pro):** Generalmente tienen un mantenimiento más sencillo y económico. Su costo inicial de creación en VonoaWeb va desde $5,200 (Impulso) y $7,400 (Presencia Pro) en pago único.
-*   **Tienda en Línea (Ej. VonoaWeb Tienda en línea):** Requieren más recursos de hosting, seguridad para transacciones y actualizaciones frecuentes de productos. La creación de una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) con VonoaWeb tiene un costo desde $10,500 en pago único.
+*   **Web Informativa (Ej. VonoaWeb Landing Express o Sistema Web Activo):** Generalmente tienen un mantenimiento más sencillo y económico. Su costo inicial de creación en VonoaWeb va desde $5,900 (Landing Express) y $9,900 (Sistema Web Activo) en pago único.
+*   **Tienda en Línea (Ej. VonoaWeb Tienda en línea):** Requieren más recursos de hosting, seguridad para transacciones y actualizaciones frecuentes de productos. La creación de una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) con VonoaWeb tiene un costo desde $14,900 en pago único.
 *   **Web con Funcionalidades Avanzadas:** Integraciones con sistemas de inventario, bases de datos complejas, portales de clientes. Estos sitios demandan un mantenimiento técnico más especializado.
 
 ### Tu Proveedor de Servicios

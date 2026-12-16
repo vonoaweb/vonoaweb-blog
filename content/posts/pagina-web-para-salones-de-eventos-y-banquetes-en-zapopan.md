@@ -104,23 +104,22 @@ Tener una página web es el primer paso. El siguiente es asegurarte de que la ge
 *   **Estrategias personalizadas:** Desarrollamos campañas de marketing digital pensadas para tu público objetivo en Jalisco, ya sea a través de Google Ads o redes sociales.
 *   **Análisis de resultados:** Monitoreamos el rendimiento de tu página y tus campañas para ajustar y optimizar constantemente.
 
-Nuestro servicio de [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html) tiene un costo de $4,500 al mes, y el presupuesto de anuncios se paga aparte.
+Nuestro servicio de [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html) tiene un costo de $4,900 al mes, y el presupuesto de anuncios se paga aparte.
 
 ## ¿Qué tipo de página web necesitas y cuánto cuesta?
 
 En VonoaWeb, entendemos que cada negocio es diferente. Por eso, ofrecemos diferentes planes que se adaptan a tus necesidades y presupuesto. Aquí te mostramos una tabla comparativa de nuestros planes de [precios](https://vonoaweb.com/precios.html) de páginas web, IVA no incluido:
 
-| Característica / Plan | Impulso ($5,200 pago único) | Presencia Pro ($7,400 pago único) | Tienda en Línea ($10,500 pago único) | Software a la Medida |
-| :-------------------- | :-------------------------- | :-------------------------------- | :--------------------------------- | :------------------- |
-| **Ideal para**        | Salones pequeños, banqueteras iniciando, presencia básica. | Salones establecidos, banqueteras con portafolio amplio. | Venta de paquetes de eventos, reservaciones con pago en línea. | Gestión integral de eventos, CRM, inventarios. |
-| **Secciones**         | 1-5 secciones (Inicio, Servicios, Galería básica, Contacto). | 6-10 secciones (más galerías, testimonios, FAQ, etc.). | Todas las secciones de Presencia Pro + catálogo de productos/servicios. | Adaptado a tus necesidades específicas. |
-| **Galería**           | Básica (hasta 10 fotos).    | Amplia (hasta 50 fotos, video).   | Múltiples galerías para productos/paquetes. | Integrado con módulos de gestión. |
-| **Formularios**       | Contacto básico.            | Contacto y cotización detallada.  | Contacto, cotización y proceso de compra. | Personalizado.       |
-| **Funcionalidades extra** | Diseño responsivo.         | Diseño responsivo, blog.          | Pasarela de pago, carrito de compras, gestión de pedidos. | CRM, ERP, sistema de reservas avanzado. |
-| **Propiedad del código** | El código es tuyo.         | El código es tuyo.                | El código es tuyo.                 | El código es tuyo, sin rentas mensuales ni licencias por usuario. |
+| Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
+| :--- | :--- | :--- | :--- |
+| **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
+| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
+| **Tienda en línea** | Desde $14,900 pago único | WooCommerce o Shopify, pasarelas de pago, SEO técnico y analíticas | Vender productos en línea |
 
-*   **Página web Impulso:** Si estás empezando o necesitas una presencia online básica para tu salón o servicio de banquetes en Zapopan, este plan es perfecto. Te da una base sólida para mostrar tus servicios principales.
-*   **Página web Presencia Pro:** Para salones o banqueteras con más experiencia que desean mostrar un portafolio más amplio, testimonios y ofrecer más información detallada. Te permite destacar tu propuesta de valor.
+*Precios vigentes en [vonoaweb.com/precios.html](https://vonoaweb.com/precios.html). El dominio, el código y el contenido son tuyos.*
+
+*   **Landing Express:** Si estás empezando o necesitas una presencia online básica para tu salón o servicio de banquetes en Zapopan, este plan es perfecto. Te da una base sólida para mostrar tus servicios principales.
+*   **Sistema Web Activo:** Para salones o banqueteras con más experiencia que desean mostrar un portafolio más amplio, testimonios y ofrecer más información detallada. Te permite destacar tu propuesta de valor.
 *   **[Tienda en línea](https://vonoaweb.com/tienda-en-linea.html):** Si deseas ofrecer paquetes de eventos predefinidos, reservaciones de fechas con pago en línea o incluso vender productos relacionados con eventos (decoración, recuerdos), este plan es ideal.
 *   **[Software a la medida](https://vonoaweb.com/software-a-la-medida.html):** Si tus necesidades van más allá y requieres un sistema para gestionar tus eventos, clientes, inventarios de mobiliario o personal de forma integral, podemos desarrollar un software exclusivo para ti. El precio es una cotización personalizada y el código es del cliente, sin rentas mensuales ni licencias por usuario.
 

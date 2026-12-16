@@ -80,4 +80,4 @@ Antes de contratar a quien sea, pide tres cosas: ejemplos de sitios que ya esté
 
 Hacerlo tú mismo ahorra dinero pero cuesta tiempo; un freelancer puede salir bien si eliges con cuidado; una agencia cuesta más al inicio, pero te da un equipo y un proceso. Lo importante es que la decisión se base en lo que necesitas que la página logre, no solo en el precio.
 
-En VonoaWeb publicamos nuestros [precios](https://vonoaweb.com/precios.html): páginas web desde $5,200 MXN en un solo pago, con hosting y dominio incluidos. Puedes ver trabajos reales en nuestro [portafolio](https://vonoaweb.com/portafolio.html) y, si quieres una opinión honesta sobre qué opción te conviene, [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb publicamos nuestros [precios](https://vonoaweb.com/precios.html): páginas web desde $5,900 MXN en un solo pago, con hosting y dominio incluidos. Puedes ver trabajos reales en nuestro [portafolio](https://vonoaweb.com/portafolio.html) y, si quieres una opinión honesta sobre qué opción te conviene, [escríbenos](https://vonoaweb.com/contacto.html).

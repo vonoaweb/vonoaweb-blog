@@ -116,7 +116,7 @@ Sabemos que el presupuesto es una consideración importante para cualquier negoc
 | **Marketing Digital**  | Nulo o muy básico                                                | Campañas Google Ads, gestión de redes sociales, email marketing     |
 | **Soporte y Mantenimiento** | Básico (actualizaciones de seguridad)                             | Soporte premium, monitoreo constante, optimización continua          |
 
-Con VonoaWeb, la versión de inicio corresponde a nuestro plan Impulso ($5,200 MXN, hasta 3 secciones) o Presencia Pro ($7,400 MXN, hasta 6 secciones), en un solo pago y con hosting y dominio incluidos. Si quieres sumar un asistente con IA que atienda por WhatsApp, el plan Transformación IA incluye página web, chatbot y una automatización por $5,999 MXN de instalación más $3,999 al mes. Los precios vigentes están siempre en nuestra página de [precios](https://vonoaweb.com/precios.html).
+Con VonoaWeb, la versión de inicio corresponde a nuestro plan Landing Express ($5,900 MXN, 1 página con hasta 3 secciones) o Sistema Web Activo ($9,900 MXN, hasta 5 secciones o páginas), en un solo pago y con hosting y dominio incluidos. Si quieres sumar un asistente con IA que atienda por WhatsApp, el Sistema Captación IA 360 incluye página web, agente con IA en WhatsApp y seguimiento automático por $14,900 MXN de instalación más $3,500 al mes. Los precios vigentes están siempre en nuestra página de [precios](https://vonoaweb.com/precios.html).
 
 ## Conclusión
 

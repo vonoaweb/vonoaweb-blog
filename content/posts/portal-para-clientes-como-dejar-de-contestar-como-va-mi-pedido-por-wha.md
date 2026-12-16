@@ -117,7 +117,7 @@ Aquí es donde entra nuestra experiencia en VonoaWeb. No vendemos soluciones gen
 *   **Escalabilidad y flexibilidad:** Puedes añadir nuevas funcionalidades a medida que tu negocio evoluciona, sin limitaciones de una plataforma preestablecida.
 *   **Integración perfecta:** Podemos integrar tu portal con tus sistemas internos existentes, como tu CRM o tu sistema de inventario.
 
-Mientras que una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) desde $10,500 (pago único, IVA no incluido) te permite vender y ofrecer seguimiento básico de pedidos, un portal de clientes a la medida va mucho más allá en la gestión integral de la relación con tus clientes. Para un portal de clientes, la inversión es una cotización personalizada, porque cada negocio es único.
+Mientras que una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) desde $14,900 (pago único, IVA no incluido) te permite vender y ofrecer seguimiento básico de pedidos, un portal de clientes a la medida va mucho más allá en la gestión integral de la relación con tus clientes. Para un portal de clientes, la inversión es una cotización personalizada, porque cada negocio es único.
 
 En VonoaWeb, entendemos que tu negocio en Guadalajara es especial. Por eso, nuestros [servicios](https://vonoaweb.com/servicios.html) están pensados para darte soluciones que realmente impacten tu operación. Puedes revisar algunos de nuestros trabajos en el [portafolio](https://vonoaweb.com/portafolio.html) para ver la calidad y el tipo de proyectos que desarrollamos.
 

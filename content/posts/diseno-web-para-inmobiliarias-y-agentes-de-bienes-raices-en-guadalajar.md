@@ -73,4 +73,4 @@ Más allá del listado de propiedades, tu sitio debe facilitar la interacción y
 
 Para una inmobiliaria o un agente en Guadalajara, el sitio web es el escaparate que trabaja aunque no estés en la oficina: muestra tus propiedades, capta datos de interesados y te da credibilidad frente a portales donde compites con cientos de anuncios. Un buen buscador, fichas completas y contacto inmediato por WhatsApp son la base.
 
-En VonoaWeb hacemos páginas web para inmobiliarias desde $5,200 MXN en un solo pago y podemos sumar un asistente con IA que conteste por WhatsApp a cualquier hora. Revisa [precios](https://vonoaweb.com/precios.html), conoce nuestro [portafolio](https://vonoaweb.com/portafolio.html) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb hacemos páginas web para inmobiliarias desde $5,900 MXN en un solo pago y podemos sumar un asistente con IA que conteste por WhatsApp a cualquier hora. Revisa [precios](https://vonoaweb.com/precios.html), conoce nuestro [portafolio](https://vonoaweb.com/portafolio.html) o [escríbenos](https://vonoaweb.com/contacto.html).

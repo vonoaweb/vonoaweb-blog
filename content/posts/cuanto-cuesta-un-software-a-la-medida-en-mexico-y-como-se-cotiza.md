@@ -103,7 +103,7 @@ Este modelo es muy diferente a la mayoría de las soluciones del mercado, que te
 
 Para que tengas una referencia de nuestros [precios](https://vonoaweb.com/precios.html) en otros [servicios](https://vonoaweb.com/servicios.html), te comentamos que ofrecemos:
 
-*   **Páginas web en pago único:** Desde $5,200 MXN (Plan Impulso), $7,400 MXN (Plan Presencia Pro) y $10,500 MXN (tienda en línea).
+*   **Páginas web en pago único:** Desde $5,900 MXN (Plan Landing Express), $9,900 MXN (Plan Sistema Web Activo) y $14,900 MXN (tienda en línea).
 *   **Asistente IA para WhatsApp:** $4,999 MXN de instalación y $2,999 MXN al mes (para tu [chatbot con IA para WhatsApp](https://vonoaweb.com/chatbot-whatsapp-ia.html)).
 
 Estos precios son más accesibles de lo que imaginas para tener una presencia profesional y herramientas avanzadas.

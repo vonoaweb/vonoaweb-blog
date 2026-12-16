@@ -39,11 +39,13 @@ En VonoaWeb, por ejemplo, ofrecemos diferentes [paquetes](https://vonoaweb.com/p
 
 Considera si el costo es único o si hay tarifas mensuales ocultas. Pregunta por dominios, hosting, certificados SSL y mantenimiento.
 
-| Servicio Web (VonoaWeb) | Pago Único (MXN, IVA no incluido) | Incluye | Ideal para |
-| :----------------------- | :--------------------------------- | :------ | :--------- |
-| Página Web "Impulso"     | Desde $5,200                       | Diseño web básico, responsive, contacto. | Negocios que necesitan una primera presencia profesional. |
-| Página Web "Presencia Pro" | Desde $7,400                       | Diseño web avanzado, más secciones, optimización SEO inicial. | PYMES que buscan destacar y atraer más clientes. |
-| Tienda en Línea          | Desde $10,500                      | Catálogo de productos, carrito de compras, pasarela de pago. | Negocios que venden productos directamente online. |
+| Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
+| :--- | :--- | :--- | :--- |
+| **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
+| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
+| **Tienda en línea** | Desde $14,900 pago único | WooCommerce o Shopify, pasarelas de pago, SEO técnico y analíticas | Vender productos en línea |
+
+*Precios vigentes en [vonoaweb.com/precios.html](https://vonoaweb.com/precios.html). El dominio, el código y el contenido son tuyos.*
 
 ## 3. ¿Tienen un portafolio de trabajos que pueda ver?
 
@@ -79,7 +81,7 @@ Pregunta si la agencia puede ayudarte con:
 *   **Inteligencia Artificial:** Implementar chatbots para atención al cliente, como nuestro [chatbot con IA para WhatsApp](https://vonoaweb.com/chatbot-whatsapp-ia.html) que puedes instalar por $4,999 + $2,999/mes.
 *   **Automatización de procesos:** Optimizar tareas repetitivas en tu negocio, con servicios desde $2,999 de instalación + $1,999/mes por automatización.
 
-En VonoaWeb, ofrecemos una gama completa de [servicios](https://vonoaweb.com/servicios.html) para que tu estrategia digital sea integral. Nuestro servicio de marketing digital + SEO tiene un costo de $4,500 al mes (el presupuesto de anuncios se paga aparte).
+En VonoaWeb, ofrecemos una gama completa de [servicios](https://vonoaweb.com/servicios.html) para que tu estrategia digital sea integral. Nuestro servicio de marketing digital + SEO tiene un costo de $4,900 al mes (el presupuesto de anuncios se paga aparte).
 
 ## 7. ¿Cómo es el proceso de diseño y cuánto tiempo toma?
 

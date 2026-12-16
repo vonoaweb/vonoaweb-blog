@@ -67,4 +67,4 @@ Pensar en tu página web como una inversión es clave. Un diseño bien ejecutado
 
 Los padres de familia en Guadalajara investigan mucho antes de elegir escuela, y casi siempre empiezan en internet. Un sitio claro, actualizado y fácil de usar desde el celular les da la información que buscan y les facilita agendar una visita, que es donde se decide la inscripción.
 
-En VonoaWeb hacemos páginas web para escuelas desde $5,200 MXN en un solo pago, y podemos sumar un asistente con IA que conteste las preguntas de admisiones por WhatsApp. Revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb hacemos páginas web para escuelas desde $5,900 MXN en un solo pago, y podemos sumar un asistente con IA que conteste las preguntas de admisiones por WhatsApp. Revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html).

@@ -87,13 +87,11 @@ En VonoaWeb entendemos que cada agencia de viajes en Guadalajara tiene necesidad
 
 Aquí te presentamos una tabla comparativa de nuestros planes de [precios](https://vonoaweb.com/precios.html) para páginas web, para que veas cuál se ajusta mejor a tu agencia:
 
-| Característica | Página Web "Impulso" ($5,200 MXN) | Página Web "Presencia Pro" ($7,400 MXN) | Tienda en Línea ($10,500 MXN) |
-|---|---|---|---|
-| **Páginas Internas** | Básicas (Inicio, Contacto, Servicios) | Más completas (Destinos, Promociones, Blog) | Catálogo de productos/paquetes, carrito de compras, proceso de pago |
-| **Diseño** | Profesional, optimizado, con plantilla base | Personalizado, más atractivo y único para tu marca | Personalizado, enfocado en venta directa de paquetes |
-| **Optimización SEO** | Básico (para aparecer en búsquedas) | Avanzado (mayor visibilidad local y general) | Avanzado (enfocado en búsqueda de productos/paquetes) |
-| **Integraciones** | Redes sociales, mapa de Google | Formularios avanzados, redes sociales, blog, galería | Pasarelas de pago (Stripe, PayPal, etc.), gestión de inventario, blog |
-| **Ideal para** | Agencias que inician su presencia online y quieren una base sólida | Agencias que buscan destacar, generar más leads y posicionarse como expertos | Agencias que desean vender sus paquetes de viaje directamente en línea |
+| Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
+| :--- | :--- | :--- | :--- |
+| **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
+| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
+| **Tienda en línea** | Desde $14,900 pago único | WooCommerce o Shopify, pasarelas de pago, SEO técnico y analíticas | Vender productos en línea |
 
 *Precios en pago único, IVA no incluido, vigentes al momento de escribir este artículo.*
 

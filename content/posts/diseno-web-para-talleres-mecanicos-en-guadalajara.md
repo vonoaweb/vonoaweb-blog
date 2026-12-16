@@ -77,4 +77,4 @@ Un taller mecánico en Guadalajara vive de la confianza y de las recomendaciones
 
 Con eso ya tienes una base sólida. Herramientas como recordatorios de servicio o un asistente con IA pueden sumarse después, cuando la base esté funcionando.
 
-En VonoaWeb hacemos páginas web para talleres desde $5,200 MXN en un solo pago. Revisa [precios](https://vonoaweb.com/precios.html), lee [cómo aparecer en el mapa de Google](/posts/como-aparecer-en-el-mapa-de-google-si-tienes-un-negocio-en-guadalajara/) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb hacemos páginas web para talleres desde $5,900 MXN en un solo pago. Revisa [precios](https://vonoaweb.com/precios.html), lee [cómo aparecer en el mapa de Google](/posts/como-aparecer-en-el-mapa-de-google-si-tienes-un-negocio-en-guadalajara/) o [escríbenos](https://vonoaweb.com/contacto.html).

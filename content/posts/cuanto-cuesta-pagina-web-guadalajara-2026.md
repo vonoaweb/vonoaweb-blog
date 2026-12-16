@@ -13,7 +13,7 @@ imageAlt: "Diseñador web trabajando en código y diseño responsive en monitor 
 imageCredit: "Fotis Fotopoulos / Unsplash"
 ---
 
-## La pregunta del millón (o de los $5,200)
+## La pregunta del millón (o de los $5,900)
 
 Es la primera pregunta que nos hacen todos los dueños de negocio en Guadalajara: **"¿Cuánto me va a costar mi página web?"** La respuesta honesta es: depende. Pero no te preocupes — aquí te damos precios reales: los que publican en sus sitios las agencias que atienden Guadalajara.
 
@@ -25,7 +25,7 @@ Para no darte rangos al aire, revisamos los precios que publican en sus propios 
 |---|---|---|---|---|
 | **Hacerla tú mismo** (Wix) | Desde $125 MXN al mes | — | Desde $230 MXN al mes (primer plan que acepta pagos) | Suscripción anual, impuestos aparte |
 | **Agencias que publican precios** (5 consultadas) | De $4,500 a $9,200 MXN | De $8,500 a $16,500 MXN | De $9,900 a $26,500 MXN | Pago único |
-| **VonoaWeb** | $5,200 MXN (hasta 3 secciones) | $7,400 MXN (hasta 6 secciones) | $10,500 MXN | Pago único, IVA no incluido |
+| **VonoaWeb** | $5,900 MXN (1 página, hasta 3 secciones) | $9,900 MXN (hasta 5 secciones o páginas) | $14,900 MXN | Pago único, IVA no incluido |
 
 Lo que más mueve el precio es cuántas secciones lleva el sitio, si vende en línea y qué tanto queda incluido: algunas agencias suman el dominio y el hosting del primer año, y otras los cobran aparte. Antes de comparar, pregunta qué incluye cada cotización.
 

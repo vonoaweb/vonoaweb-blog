@@ -68,7 +68,7 @@ Más allá de la información básica, tu sitio web puede ser una plataforma pod
 
 Imagina que tus clientes pueden explorar tu catálogo completo y hasta solicitar una cotización personalizada directamente desde tu web. Esto agiliza el proceso de ventas y libera tiempo para tu equipo.
 
-Para empresas que venden productos específicos, una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) puede ser la solución. Permite a distribuidores o clientes mayoristas realizar pedidos de forma autónoma. En VonoaWeb, podemos desarrollar una tienda en línea desde $10,500 MXN (IVA no incluido).
+Para empresas que venden productos específicos, una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) puede ser la solución. Permite a distribuidores o clientes mayoristas realizar pedidos de forma autónoma. En VonoaWeb, podemos desarrollar una tienda en línea desde $14,900 MXN (IVA no incluido).
 
 ### Integración con Sistemas Existentes (ERP/CRM)
 
@@ -100,14 +100,11 @@ Aquí te mostramos una comparativa de nuestras soluciones principales, pensadas 
 
 ### Comparativa de Soluciones VonoaWeb para la Industria
 
-| Característica              | Página Web "Impulso" ($5,200 MXN) | Página Web "Presencia Pro" ($7,400 MXN) | Tienda en Línea ($10,500 MXN) | Software a la Medida (Cotización personalizada) |
-| :-------------------------- | :-------------------------------- | :------------------------------------- | :--------------------------- | :---------------------------------------------- |
-| **Objetivo Principal**      | Presencia básica, contacto        | Mostrar servicios y portafolio         | Venta de productos en línea  | Automatización de procesos específicos        |
-| **Ideal para**              | Empresas pequeñas, inicio digital | Medianas empresas, expansión           | Mayoristas, refaccionarias   | Necesidades únicas, integración profunda      |
-| **Funcionalidades Clave**   | Info de contacto, servicios       | Portafolio, formularios avanzados       | Catálogo, carrito, pagos     | CRM, ERP, inventario, logística personalizada |
-| **Soporte IA**              | No                                | Opcional (Asistente IA)                | Opcional (Asistente IA)      | Integración IA personalizada                  |
-| **Propiedad del Código**    | Sí (del sitio web)                | Sí (del sitio web)                     | Sí (de la tienda)            | Sí (del software)                             |
-| **Rentas Mensuales**        | No (hosting y dominio aparte)     | No (hosting y dominio aparte)          | No (hosting y dominio aparte) | No (pago único)                                 |
+| Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
+| :--- | :--- | :--- | :--- |
+| **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
+| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
+| **Tienda en línea** | Desde $14,900 pago único | WooCommerce o Shopify, pasarelas de pago, SEO técnico y analíticas | Vender productos en línea |
 
 *Todos los precios son en MXN y no incluyen IVA.*
 

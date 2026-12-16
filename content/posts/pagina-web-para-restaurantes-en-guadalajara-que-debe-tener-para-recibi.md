@@ -43,7 +43,7 @@ Este es, quizás, el componente más crítico para un restaurante que busca reci
 
 Un sistema de pedidos en línea propio, como una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) integrada a tu web, te permite mantener el control total. Recibes el 100% de la ganancia por cada pedido, controlas la experiencia del cliente y construyes tu propia base de datos.
 
-Con una solución como la que ofrecemos en VonoaWeb, puedes tener tu sistema de pedidos online desde $10,500 en pago único. Es una inversión que se recupera rápidamente.
+Con una solución como la que ofrecemos en VonoaWeb, puedes tener tu sistema de pedidos online desde $14,900 en pago único. Es una inversión que se recupera rápidamente.
 
 ### Opciones de Entrega y Recogida: Flexibilidad para el Cliente Tapatío
 
@@ -72,7 +72,7 @@ Aquí te mostramos una comparación rápida entre tener tu propio sistema de ped
 | **Control de Datos**      | 100% tuyos (para marketing, fidelización)          | Pertenecen a la plataforma                            |
 | **Branding y Experiencia**| Totalmente personalizado a tu marca                | Estandarizado, limitado, compites con otros negocios  |
 | **Comunicación Cliente**  | Directa, puedes ofrecer promociones exclusivas     | Limitada, la app es el intermediario                  |
-| **Costo Inicial**         | Inversión única (desde $10,500 por [tienda en línea](https://vonoaweb.com/tienda-en-linea.html)) | Nulo                                                  |
+| **Costo Inicial**         | Inversión única (desde $14,900 por [tienda en línea](https://vonoaweb.com/tienda-en-linea.html)) | Nulo                                                  |
 | **Flexibilidad**          | Completa, puedes configurar todo a tu gusto        | Restringida por las políticas de la plataforma        |
 
 ## Integración con IA y Marketing Local: Potenciando Tu Restaurante en Jalisco
@@ -140,9 +140,9 @@ Para necesidades muy específicas, como integrar tu sistema de pedidos con tu in
 
 Sabemos que el presupuesto es importante para cualquier negocio en Guadalajara. En VonoaWeb, ofrecemos soluciones adaptadas a diferentes necesidades y presupuestos.
 
-Puedes empezar con una página web profesional desde $5,200 (paquete Impulso) para tener tu presencia online. Si buscas una página más robusta con más secciones y funcionalidades, el paquete Presencia Pro está disponible desde $7,400.
+Puedes empezar con una página web profesional desde $5,900 (paquete Landing Express) para tener tu presencia online. Si buscas una página más robusta con más secciones y funcionalidades, el paquete Sistema Web Activo está disponible desde $9,900.
 
-Y si lo que necesitas es el sistema de pedidos en línea que hemos estado comentando, nuestro paquete de [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) comienza en $10,500. Todos nuestros [precios](https://vonoaweb.com/precios.html) son en pago único (IVA no incluido), para que no tengas sorpresas ni mensualidades ocultas por el sitio web.
+Y si lo que necesitas es el sistema de pedidos en línea que hemos estado comentando, nuestro paquete de [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) comienza en $14,900. Todos nuestros [precios](https://vonoaweb.com/precios.html) son en pago único (IVA no incluido), para que no tengas sorpresas ni mensualidades ocultas por el sitio web.
 
 Una página web no es un gasto, es una inversión inteligente que te permite competir, crecer y, lo más importante, recibir más pedidos directamente de tus clientes en Guadalajara.
 

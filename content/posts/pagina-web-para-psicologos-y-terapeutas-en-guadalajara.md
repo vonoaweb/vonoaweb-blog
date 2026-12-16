@@ -77,20 +77,14 @@ En VonoaWeb, entendemos que cada profesional tiene necesidades diferentes. Por e
 
 Aquí te dejamos una tabla comparativa de nuestros paquetes web más populares para que veas cuál se ajusta mejor a tu consulta:
 
-| Característica        | Impulso                                   | Presencia Pro                               |
-| :-------------------- | :---------------------------------------- | :------------------------------------------ |
-| **Ideal para**        | Consulta nueva, presencia básica          | Consulta establecida, mayor interacción     |
-| **Número de páginas** | 1 página (landing page)                   | Hasta 5 secciones (inicio, servicios, etc.) |
-| **Diseño responsivo** | Sí                                        | Sí                                          |
-| **Formulario contacto** | Sí                                        | Sí                                          |
-| **Blog**              | No                                        | Sí                                          |
-| **Galería de imágenes** | Pequeña                                   | Amplia                                      |
-| **Integración Google Maps** | Sí                                        | Sí                                          |
-| **Optimización SEO básica** | Sí                                        | Sí                                          |
-| **Integración WhatsApp** | Sí                                        | Sí                                          |
-| **Precio (pago único, MXN sin IVA)** | Desde $5,200                              | Desde $7,400                                |
+| Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
+| :--- | :--- | :--- | :--- |
+| **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
+| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
 
-Si además de tu consulta, buscas vender cursos en línea, libros o material didáctico, podemos desarrollar una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) desde $10,500 (IVA no incluido). Y si necesitas un sistema de gestión de pacientes a la medida, para llevar expedientes o citas de forma personalizada, contamos con desarrollo de [software a la medida](https://vonoaweb.com/software-a-la-medida.html). Este es un proyecto único, con cotización personalizada, se paga una sola vez y el código es tuyo, sin rentas mensuales ni licencias por usuario.
+*Precios vigentes en [vonoaweb.com/precios.html](https://vonoaweb.com/precios.html). El dominio, el código y el contenido son tuyos.*
+
+Si además de tu consulta, buscas vender cursos en línea, libros o material didáctico, podemos desarrollar una [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) desde $14,900 (IVA no incluido). Y si necesitas un sistema de gestión de pacientes a la medida, para llevar expedientes o citas de forma personalizada, contamos con desarrollo de [software a la medida](https://vonoaweb.com/software-a-la-medida.html). Este es un proyecto único, con cotización personalizada, se paga una sola vez y el código es tuyo, sin rentas mensuales ni licencias por usuario.
 
 ## Tu Estrategia Digital: Más Allá de la Página
 

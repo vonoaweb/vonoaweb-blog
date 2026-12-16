@@ -40,7 +40,7 @@ Una página bien construida es esencial. Si tu web tiene un código limpio, una 
 *   **Mapa del sitio (sitemap.xml):** Un archivo que lista todas las páginas de tu sitio para que Google las encuentre fácilmente.
 *   **Archivo robots.txt:** Indica a los rastreadores qué partes de tu sitio pueden o no rastrear.
 
-En VonoaWeb, cuando desarrollamos una [página web nueva](https://vonoaweb.com/servicios.html), nos aseguramos de que cumpla con estos estándares técnicos desde el inicio. Nuestros paquetes como Impulso (desde $5,200) o Presencia Pro (desde $7,400) están diseñados con esta base sólida.
+En VonoaWeb, cuando desarrollamos una [página web nueva](https://vonoaweb.com/servicios.html), nos aseguramos de que cumpla con estos estándares técnicos desde el inicio. Nuestros paquetes como Landing Express (desde $5,900) o Sistema Web Activo (desde $9,900) están diseñados con esta base sólida.
 
 ### Contenido Relevante y de Calidad
 
@@ -150,7 +150,7 @@ El SEO no es un trabajo de una sola vez. Google prefiere los sitios que se actua
 
 Entendemos que como dueño de un negocio en Guadalajara, tienes muchas cosas en mente. La optimización web puede parecer compleja, pero estás en VonoaWeb para simplificarte el camino.
 
-Nuestros [servicios](https://vonoaweb.com/servicios.html) de diseño web no solo crean una página visualmente atractiva, sino que la construyen desde cero pensando en la visibilidad en Google. Desde una página web básica con nuestro paquete Impulso (desde $5,200) hasta una robusta [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) (desde $10,500), nos enfocamos en que tu sitio esté técnicamente optimizado para el rastreo e indexación.
+Nuestros [servicios](https://vonoaweb.com/servicios.html) de diseño web no solo crean una página visualmente atractiva, sino que la construyen desde cero pensando en la visibilidad en Google. Desde una página web básica con nuestro paquete Landing Express (desde $5,900) hasta una robusta [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) (desde $14,900), nos enfocamos en que tu sitio esté técnicamente optimizado para el rastreo e indexación.
 
 Además, podemos ir más allá:
 

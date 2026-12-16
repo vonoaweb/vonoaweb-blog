@@ -121,7 +121,7 @@ Al final del día, la mejor pasarela es la que mejor se adapta a tu negocio en G
 
 ## Integrando tu Pasarela de Pago con VonoaWeb
 
-En VonoaWeb, sabemos que la tecnología debe ser una aliada, no una complicación. Cuando creamos tu [tienda en línea](https://vonoaweb.com/tienda-en-linea.html), que puede ser desde $10,500, nos encargamos de integrar la pasarela de pago que mejor se adapte a tu modelo de negocio y a las necesidades de tus clientes en Jalisco.
+En VonoaWeb, sabemos que la tecnología debe ser una aliada, no una complicación. Cuando creamos tu [tienda en línea](https://vonoaweb.com/tienda-en-linea.html), que puede ser desde $14,900, nos encargamos de integrar la pasarela de pago que mejor se adapte a tu modelo de negocio y a las necesidades de tus clientes en Jalisco.
 
 Nuestros [servicios](https://vonoaweb.com/servicios.html) van más allá de solo poner tu negocio en línea. Te asesoramos para que tu plataforma sea funcional, segura y orientada a la venta. Si necesitas soluciones muy específicas, nuestro desarrollo de [software a la medida](https://vonoaweb.com/software-a-la-medida.html) te da el control total sobre tu código, sin rentas mensuales ni licencias por usuario.
 

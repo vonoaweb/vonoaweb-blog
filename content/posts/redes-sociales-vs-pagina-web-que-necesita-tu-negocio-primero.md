@@ -98,4 +98,4 @@ Las redes sociales son excelentes para que te descubran y para mantener contacto
 
 Si tuvieras que elegir solo una para empezar, piensa en cómo te buscan tus clientes: si te descubren navegando, empieza con redes; si te buscan en Google cuando ya necesitan algo, empieza con tu página web.
 
-En VonoaWeb hacemos páginas web desde $5,200 MXN en un solo pago, con integración a tus redes sociales. Revisa [precios](https://vonoaweb.com/precios.html), lee nuestra [guía de Instagram para negocios locales](/posts/instagram-para-negocios-locales-en-guadalajara-guia-2026/) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb hacemos páginas web desde $5,900 MXN en un solo pago, con integración a tus redes sociales. Revisa [precios](https://vonoaweb.com/precios.html), lee nuestra [guía de Instagram para negocios locales](/posts/instagram-para-negocios-locales-en-guadalajara-guia-2026/) o [escríbenos](https://vonoaweb.com/contacto.html).

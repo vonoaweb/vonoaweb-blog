@@ -86,4 +86,4 @@ Instagram sigue siendo una gran vitrina para negocios locales en Guadalajara: mu
 
 Recuerda que tu cuenta de Instagram no es tuya del todo: depende de las reglas y del algoritmo de la plataforma. Lleva a tus seguidores a un lugar que sí controlas, como tu WhatsApp y tu página web. Te lo explicamos en [redes sociales vs página web](/posts/redes-sociales-vs-pagina-web-que-necesita-tu-negocio-primero/).
 
-En VonoaWeb hacemos páginas web desde $5,200 MXN en un solo pago, con integración a tus redes sociales. Revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html).
+En VonoaWeb hacemos páginas web desde $5,900 MXN en un solo pago, con integración a tus redes sociales. Revisa [precios](https://vonoaweb.com/precios.html) o [escríbenos](https://vonoaweb.com/contacto.html).

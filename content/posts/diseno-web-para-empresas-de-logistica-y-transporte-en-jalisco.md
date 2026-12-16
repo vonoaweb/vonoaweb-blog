@@ -38,7 +38,7 @@ Piensa en funcionalidades que resuelvan dudas y agilicen procesos:
 *   **Sección de preguntas frecuentes (FAQ):** Resuelve dudas comunes sobre tiempos de entrega, seguros, tipos de vehículos, etc.
 *   **Testimonios y casos de éxito:** Muestra la satisfacción de tus clientes en Jalisco y refuerza tu reputación.
 
-En VonoaWeb, hemos trabajado en [portafolio](https://vonoaweb.com/portafolio.html) para diversos sectores, y sabemos cómo adaptar estas funcionalidades a las necesidades específicas de tu negocio de logística. Ofrecemos desde sitios web básicos con nuestro plan Impulso desde $5,200, hasta soluciones más robustas con Presencia Pro por $7,400.
+En VonoaWeb, hemos trabajado en [portafolio](https://vonoaweb.com/portafolio.html) para diversos sectores, y sabemos cómo adaptar estas funcionalidades a las necesidades específicas de tu negocio de logística. Ofrecemos desde sitios web básicos con nuestro plan Landing Express desde $5,900, hasta soluciones más robustas con Sistema Web Activo por $9,900.
 
 ## La Inteligencia Artificial: Tu Aliado en la Logística Digital
 
@@ -96,7 +96,7 @@ Esto implica:
 *   **Google My Business:** Asegurarte de que tu perfil esté completo y actualizado, con tu dirección en Zapopan, horarios y servicios.
 *   **Contenido relevante:** Crear secciones en tu web que hablen de rutas específicas en Jalisco, desafíos de transporte en la región, etc.
 
-Con nuestro servicio de [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html), por $4,500 al mes (el presupuesto de anuncios se paga aparte), te ayudamos a posicionarte en los resultados de búsqueda más relevantes para tu negocio en Jalisco.
+Con nuestro servicio de [SEO local y marketing digital](https://vonoaweb.com/seo-local-guadalajara.html), por $4,900 al mes (el presupuesto de anuncios se paga aparte), te ayudamos a posicionarte en los resultados de búsqueda más relevantes para tu negocio en Jalisco.
 
 ### Contenido de Valor: Demuestra tu Expertise
 
@@ -114,11 +114,11 @@ Entendemos que el presupuesto es importante. En VonoaWeb, ofrecemos soluciones a
 
 Aquí te mostramos una tabla comparativa de nuestros planes de diseño web:
 
-| Plan de Diseño Web | Precio (MXN, IVA no incluido) | Descripción para Logística | Enlace |
-| :----------------- | :----------------------------- | :--------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------- |
-| **Impulso**        | $5,200                         | Ideal para una presencia digital inicial. Muestra tus servicios básicos, contacto y ubicación. | [servicios](https://vonoaweb.com/servicios.html) y [precios](https://vonoaweb.com/precios.html) |
-| **Presencia Pro**  | $7,400                         | Más completo. Incluye formularios de cotización, catálogo de servicios detallado, y sección de rutas o áreas de operación.          | [servicios](https://vonoaweb.com/servicios.html) y [precios](https://vonoaweb.com/precios.html) |
-| **Tienda en Línea**| $10,500                        | Útil si vendes materiales de embalaje, repuestos o para gestionar reservas de servicios estandarizados de flete.                  | [tienda en línea](https://vonoaweb.com/tienda-en-linea.html) y [precios](https://vonoaweb.com/precios.html) |
+| Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
+| :--- | :--- | :--- | :--- |
+| **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
+| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
+| **Tienda en línea** | Desde $14,900 pago único | WooCommerce o Shopify, pasarelas de pago, SEO técnico y analíticas | Vender productos en línea |
 
 Estos precios son por el diseño y desarrollo de tu sitio web, un pago único que te da la propiedad de tu plataforma. Los servicios de IA, automatización y marketing digital son complementarios y se facturan aparte, como te lo hemos explicado.
 
