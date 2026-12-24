@@ -103,7 +103,7 @@ Aquí te mostramos una comparativa de nuestras soluciones principales, pensadas 
 | Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
 | :--- | :--- | :--- | :--- |
 | **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
-| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
+| **Sistema Web Activo** (recomendado) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
 | **Tienda en línea** | Desde $14,900 pago único | WooCommerce o Shopify, pasarelas de pago, SEO técnico y analíticas | Vender productos en línea |
 
 *Todos los precios son en MXN y no incluyen IVA.*

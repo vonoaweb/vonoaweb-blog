@@ -75,12 +75,12 @@ La instalación de nuestro Asistente IA tiene un costo de $4,999 (IVA no incluid
 
 En VonoaWeb, entendemos que cada profesional tiene necesidades diferentes. Por eso, ofrecemos distintas soluciones que se adaptan a tu presupuesto y a la complejidad que requieras. Todas nuestras páginas incluyen diseño responsivo, autoadministración de contenidos y optimización SEO básica. Puedes conocer más detalles de nuestros [servicios](https://vonoaweb.com/servicios.html) y [precios](https://vonoaweb.com/precios.html).
 
-Aquí te dejamos una tabla comparativa de nuestros paquetes web más populares para que veas cuál se ajusta mejor a tu consulta:
+Aquí te dejamos una tabla comparativa de nuestros paquetes web para que veas cuál se ajusta mejor a tu consulta:
 
 | Plan | Precio (MXN, IVA no incluido) | Qué incluye | Ideal para |
 | :--- | :--- | :--- | :--- |
 | **Landing Express** | $5,900 pago único | 1 página con hasta 3 secciones, botón a WhatsApp y formulario, SEO base, hosting y dominio a tu nombre; entrega en 7 días hábiles (tú compartes textos y fotos) | Arrancar rápido con una presencia profesional |
-| **Sistema Web Activo** (el más elegido) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
+| **Sistema Web Activo** (recomendado) | $9,900 pago único | Hasta 5 secciones o páginas, redactamos tus textos tras una entrevista de 25 min, cotizador a WhatsApp, Google Business Profile y SEO para IA | Negocios que quieren que la página les traiga clientes |
 
 *Precios vigentes en [vonoaweb.com/precios.html](https://vonoaweb.com/precios.html). El dominio, el código y el contenido son tuyos.*
 
